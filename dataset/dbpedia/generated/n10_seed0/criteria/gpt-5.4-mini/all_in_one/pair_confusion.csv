@@ -1,0 +1,111 @@
+layer,gt,pred,class_a,class_b,count,rate
+2,"agent, person, playboy playmate","agent, person, play","agent, person, playboy playmate","agent, person, play",10,1.0
+2,"event, tournament, womens tennis association tournament","event, tournament, tennis tournament","event, tournament, womens tennis association tournament","event, tournament, tennis tournament",10,1.0
+2,"agent, sports manager, soccer manager","agent, athlete, soccer player","agent, sports manager, soccer manager","agent, athlete, soccer player",5,0.5
+2,"agent, person, beauty queen","agent, person, model","agent, person, beauty queen","agent, person, model",4,0.4
+2,"work, musical work, artist discography","agent, group, band","work, musical work, artist discography","agent, group, band",3,0.3
+2,"agent, racing driver, formula one racer","agent, racing driver, river","agent, racing driver, formula one racer","agent, racing driver, river",3,0.3
+2,"agent, person, philosopher","agent, writer, historian","agent, person, philosopher","agent, writer, historian",3,0.3
+2,"agent, organisation member, sports team member","sports season, sports team season, soccer club season","agent, organisation member, sports team member","sports season, sports team season, soccer club season",3,0.3
+2,"agent, broadcaster, television station","agent, broadcaster, broadcast network","agent, broadcaster, television station","agent, broadcaster, broadcast network",3,0.3
+2,"agent, comics character, animanga character","agent, fictional character, mythological figure","agent, comics character, animanga character","agent, fictional character, mythological figure",2,0.2
+2,"work, cartoon, anime","work, software, video game","work, cartoon, anime","work, software, video game",2,0.2
+2,"work, musical work, artist discography","agent, musical artist, musical","work, musical work, artist discography","agent, musical artist, musical",2,0.2
+2,"agent, broadcaster, broadcast network","agent, broadcaster, television station","agent, broadcaster, broadcast network","agent, broadcaster, television station",2,0.2
+2,"event, societal event, convention","event, societal event, music festival","event, societal event, convention","event, societal event, music festival",2,0.2
+2,"agent, politician, governor","agent, politician, senator","agent, politician, governor","agent, politician, senator",2,0.2
+2,"agent, person, office holder","agent, politician, member of parliament","agent, person, office holder","agent, politician, member of parliament",2,0.2
+2,"agent, politician, prime minister","agent, politician, member of parliament","agent, politician, prime minister","agent, politician, member of parliament",2,0.2
+2,"agent, sports league, rugby league","event, tournament, soccer tournament","agent, sports league, rugby league","event, tournament, soccer tournament",2,0.2
+2,"event, tournament, soccer tournament","event, olympics, olympic event","event, tournament, soccer tournament","event, olympics, olympic event",2,0.2
+2,"agent, organisation member, sports team member","agent, educational institution, school","agent, organisation member, sports team member","agent, educational institution, school",2,0.2
+2,"place, settlement, town","place, settlement, village","place, settlement, town","place, settlement, village",2,0.2
+2,"event, sports event, wrestling event","event, tournament, soccer tournament","event, sports event, wrestling event","event, tournament, soccer tournament",2,0.2
+2,"agent, actor, adult actor","agent, actor, voice actor","agent, actor, adult actor","agent, actor, voice actor",1,0.1
+2,"agent, person, ambassador","agent, person, business person","agent, person, ambassador","agent, person, business person",1,0.1
+2,"agent, gridiron football player, american football player","agent, coach, college coach","agent, gridiron football player, american football player","agent, coach, college coach",1,0.1
+2,"agent, comics character, animanga character","agent, fictional character, soap character","agent, comics character, animanga character","agent, fictional character, soap character",1,0.1
+2,"agent, person, architect","agent, person, business person","agent, person, architect","agent, person, business person",1,0.1
+2,"work, musical work, artist discography","work, musical work, album","work, musical work, artist discography","work, musical work, album",1,0.1
+2,"agent, sports team, australian football team","agent, sports team, canadian football team","agent, sports team, australian football team","agent, sports team, canadian football team",1,0.1
+2,"agent, athlete, australian rules football player","agent, athlete, horse rider","agent, athlete, australian rules football player","agent, athlete, horse rider",1,0.1
+2,"agent, company, bank","agent, person, business person","agent, company, bank","agent, person, business person",1,0.1
+2,"agent, company, bank","agent, organisation, public transit system","agent, company, bank","agent, organisation, public transit system",1,0.1
+2,"agent, sports league, baseball league","event, tournament, soccer tournament","agent, sports league, baseball league","event, tournament, soccer tournament",1,0.1
+2,"agent, volleyball player, beach volleyball player","agent, volleyball player, play","agent, volleyball player, beach volleyball player","agent, volleyball player, play",1,0.1
+2,"work, database, biological database","work, software, video game","work, database, biological database","work, software, video game",1,0.1
+2,"agent, broadcaster, broadcast network","agent, company, publisher","agent, broadcaster, broadcast network","agent, company, publisher",1,0.1
+2,"agent, broadcaster, broadcast network","agent, organisation, public transit system","agent, broadcaster, broadcast network","agent, organisation, public transit system",1,0.1
+2,"agent, broadcaster, broadcast network","agent, presenter, radio host","agent, broadcaster, broadcast network","agent, presenter, radio host",1,0.1
+2,"agent, company, bus company","agent, organisation, public transit system","agent, company, bus company","agent, organisation, public transit system",1,0.1
+2,"agent, sports team, canadian football team","agent, organisation, military unit","agent, sports team, canadian football team","agent, organisation, military unit",1,0.1
+2,"agent, cleric, cardinal","agent, cleric, christian bishop","agent, cleric, cardinal","agent, cleric, christian bishop",1,0.1
+2,"agent, cleric, cardinal","agent, cleric, saint","agent, cleric, cardinal","agent, cleric, saint",1,0.1
+2,"place, building, castle","place, building, historic building","place, building, castle","place, building, historic building",1,0.1
+2,"agent, person, chef","place, building, restaurant","agent, person, chef","place, building, restaurant",1,0.1
+2,"agent, cleric, christian bishop","agent, person, religious","agent, cleric, christian bishop","agent, person, religious",1,0.1
+2,"agent, artist, comedian","agent, writer, screen writer","agent, artist, comedian","agent, writer, screen writer",1,0.1
+2,"agent, artist, comedian","agent, person, model","agent, artist, comedian","agent, person, model",1,0.1
+2,"agent, artist, comics creator","agent, artist, painter","agent, artist, comics creator","agent, artist, painter",1,0.1
+2,"agent, politician, congressman","agent, writer, historian","agent, politician, congressman","agent, writer, historian",1,0.1
+2,"agent, politician, congressman","agent, person, judge","agent, politician, congressman","agent, person, judge",1,0.1
+2,"event, societal event, convention","place, settlement, town","event, societal event, convention","place, settlement, town",1,0.1
+2,"event, societal event, convention","event, race, cycling race","event, societal event, convention","event, race, cycling race",1,0.1
+2,"place, infrastructure, dam","place, body of water, lake","place, infrastructure, dam","place, body of water, lake",1,0.1
+2,"agent, person, economist","agent, person, business person","agent, person, economist","agent, person, business person",1,0.1
+2,"agent, person, engineer","agent, person, business person","agent, person, engineer","agent, person, business person",1,0.1
+2,"agent, person, engineer","agent, person, judge","agent, person, engineer","agent, person, judge",1,0.1
+2,"agent, scientist, entomologist","species, animal, arachnid","agent, scientist, entomologist","species, animal, arachnid",1,0.1
+2,"agent, artist, fashion designer","agent, writer, screen writer","agent, artist, fashion designer","agent, writer, screen writer",1,0.1
+2,"event, sports event, football match","event, societal event, military conflict","event, sports event, football match","event, societal event, military conflict",1,0.1
+2,"agent, politician, governor","agent, person, office holder","agent, politician, governor","agent, person, office holder",1,0.1
+2,"agent, writer, historian","agent, person, office holder","agent, writer, historian","agent, person, office holder",1,0.1
+2,"agent, sports team, hockey team","agent, organisation, ice hockey league","agent, sports team, hockey team","agent, organisation, ice hockey league",1,0.1
+2,"place, building, hospital","agent, educational institution, library","place, building, hospital","agent, educational institution, library",1,0.1
+2,"agent, athlete, jockey","agent, athlete, horse rider","agent, athlete, jockey","agent, athlete, horse rider",1,0.1
+2,"agent, athlete, jockey","agent, person, horse trainer","agent, athlete, jockey","agent, person, horse trainer",1,0.1
+2,"agent, person, journalist","agent, person, business person","agent, person, journalist","agent, person, business person",1,0.1
+2,"agent, person, journalist","agent, writer, historian","agent, person, journalist","agent, writer, historian",1,0.1
+2,"agent, person, journalist","agent, broadcaster, television station","agent, person, journalist","agent, broadcaster, television station",1,0.1
+2,"agent, athlete, lacrosse player","agent, broadcaster, radio station","agent, athlete, lacrosse player","agent, broadcaster, radio station",1,0.1
+2,"work, periodical literature, magazine","work, comic, manga","work, periodical literature, magazine","work, comic, manga",1,0.1
+2,"work, periodical literature, magazine","work, periodical literature, newspaper","work, periodical literature, magazine","work, periodical literature, newspaper",1,0.1
+2,"agent, politician, mayor","agent, politician, member of parliament","agent, politician, mayor","agent, politician, member of parliament",1,0.1
+2,"event, sports event, mixed martial arts event","work, periodical literature, magazine","event, sports event, mixed martial arts event","work, periodical literature, magazine",1,0.1
+2,"event, sports event, mixed martial arts event","event, sports event, wrestling event","event, sports event, mixed martial arts event","event, sports event, wrestling event",1,0.1
+2,"agent, person, model","agent, artist, fashion designer","agent, person, model","agent, artist, fashion designer",1,0.1
+2,"agent, person, monarch","agent, person, noble","agent, person, monarch","agent, person, noble",1,0.1
+2,"place, natural place, mountain","place, natural place, volcano","place, natural place, mountain","place, natural place, volcano",1,0.1
+2,"event, societal event, music festival","agent, organisation, political party","event, societal event, music festival","agent, organisation, political party",1,0.1
+2,"topical concept, genre, music genre","place, settlement, town","topical concept, genre, music genre","place, settlement, town",1,0.1
+2,"agent, racing driver, nascar driver","agent, racing driver, river","agent, racing driver, nascar driver","agent, racing driver, river",1,0.1
+2,"agent, person, office holder","agent, person, religious","agent, person, office holder","agent, person, religious",1,0.1
+2,"agent, person, office holder","agent, organisation, political party","agent, person, office holder","agent, organisation, political party",1,0.1
+2,"agent, person, office holder","agent, educational institution, university","agent, person, office holder","agent, educational institution, university",1,0.1
+2,"agent, person, office holder","agent, person, economist","agent, person, office holder","agent, person, economist",1,0.1
+2,"agent, person, office holder","agent, person, noble","agent, person, office holder","agent, person, noble",1,0.1
+2,"agent, person, office holder","agent, person, ambassador","agent, person, office holder","agent, person, ambassador",1,0.1
+2,"agent, person, office holder","agent, politician, governor","agent, person, office holder","agent, politician, governor",1,0.1
+2,"agent, person, philosopher","agent, writer, poet","agent, person, philosopher","agent, writer, poet",1,0.1
+2,"agent, person, philosopher","agent, person, judge","agent, person, philosopher","agent, person, judge",1,0.1
+2,"work, written work, play","work, musical work, musical","work, written work, play","work, musical work, musical",1,0.1
+2,"work, written work, play","place, venue, theatre","work, written work, play","place, venue, theatre",1,0.1
+2,"agent, politician, president","agent, politician, senator","agent, politician, president","agent, politician, senator",1,0.1
+2,"agent, politician, president","agent, person, judge","agent, politician, president","agent, person, judge",1,0.1
+2,"agent, politician, president","agent, person, business person","agent, politician, president","agent, person, business person",1,0.1
+2,"agent, politician, president","agent, politician, member of parliament","agent, politician, president","agent, politician, member of parliament",1,0.1
+2,"agent, politician, president","agent, politician, prime minister","agent, politician, president","agent, politician, prime minister",1,0.1
+2,"agent, organisation, public transit system","place, route of transportation, railway line","agent, organisation, public transit system","place, route of transportation, railway line",1,0.1
+2,"agent, organisation, public transit system","agent, educational institution, library","agent, organisation, public transit system","agent, educational institution, library",1,0.1
+2,"agent, presenter, radio host","agent, broadcaster, radio station","agent, presenter, radio host","agent, broadcaster, radio station",1,0.1
+2,"agent, person, religious","agent, cleric, christian bishop","agent, person, religious","agent, cleric, christian bishop",1,0.1
+2,"species, animal, reptile","species, eukaryote, fungus","species, animal, reptile","species, eukaryote, fungus",1,0.1
+2,"place, building, restaurant","place, building, hotel","place, building, restaurant","place, building, hotel",1,0.1
+2,"agent, cleric, saint","agent, person, religious","agent, cleric, saint","agent, person, religious",1,0.1
+2,"agent, politician, senator","agent, person, business person","agent, politician, senator","agent, person, business person",1,0.1
+2,"agent, politician, senator","agent, writer, historian","agent, politician, senator","agent, writer, historian",1,0.1
+2,"agent, politician, senator","agent, athlete, baseball player","agent, politician, senator","agent, athlete, baseball player",1,0.1
+2,"agent, winter sport player, skier","agent, winter sport player, play","agent, winter sport player, skier","agent, winter sport player, play",1,0.1
+2,"agent, sports league, soccer league","agent, sports league, basketball league","agent, sports league, soccer league","agent, sports league, basketball league",1,0.1
+2,"event, tournament, soccer tournament","agent, sports league, soccer league","event, tournament, soccer tournament","agent, sports league, soccer league",1,0.1
+2,"agent, organisation, trade union","agent, organisation, public transit system","agent, organisation, trade union","agent, organisation, public transit system",1,0.1

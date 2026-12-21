@@ -1,0 +1,16 @@
+{% if dataset == 'wos' %}
+You will be provided with an academic abstract, and please select exactly {{ k }} most relevant domain categories from the following candidates: [{{ candidates_str }}].
+{% elif dataset == 'amazon' %}
+You will be provided with a product review, and please select exactly {{ k }} most relevant product categories from the following candidates: [{{ candidates_str }}].
+{% elif dataset == 'dbpedia' %}
+You will be provided with a Wikipedia article, and please select exactly {{ k }} most relevant categories from the following candidates: [{{ candidates_str }}].
+{% endif %}
+Put the most relevant ones first.
+{% if desc_block %}
+
+Below are descriptions for each class:
+{{ desc_block }}
+{% endif %}
+
+Output ONLY the category names as a comma-separated list, nothing else.
+Example: class 1, class 2, ...

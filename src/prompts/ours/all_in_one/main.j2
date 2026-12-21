@@ -1,0 +1,27 @@
+{% if dataset == 'wos' %}
+You will be provided with an academic abstract, and please select its domain type from the following taxonomy paths: [{{ candidates_str }}].
+{% elif dataset == 'amazon' %}
+You will be provided with an Amazon product review, and please select its product type from the following taxonomy paths: [{{ candidates_str }}].
+{% elif dataset == 'dbpedia' %}
+You will be provided with a Wikipedia article, and please select its type from the following taxonomy paths: [{{ candidates_str }}].
+{% endif %}
+Just give the taxonomy path as shown in the provided list.
+{% if desc_block %}
+
+Below are descriptions for each class:
+{{ desc_block }}
+{% endif %}
+{% if disambiguation_rules %}
+
+Criteria to distinguish between easily confused candidates:
+{{ disambiguation_rules }}
+{% endif %}
+{% if stage1_prediction %}
+
+A first pass over the full taxonomy already chose: {{ stage1_prediction }}
+The candidates above are that choice plus the classes it is most often confused with.
+{% if disambiguation_rules %}Keep it unless the criteria above show one of the others fits better.{% else %}Keep it unless one of the others clearly fits better.{% endif %}
+{% endif %}
+
+You MUST output one of the exact taxonomy paths listed above, copied verbatim. Do NOT output a partial path, keywords, descriptions, or any other text — output the complete path through all levels, separated by ', '.
+Example: Level 1 class, Level 2 class, ...

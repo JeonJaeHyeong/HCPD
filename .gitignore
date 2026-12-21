@@ -1,0 +1,8 @@
+.env
+results/
+dataset/*/*_train.csv
+dataset/*/generated/*/*_train_sample.csv
+dataset/*/generated/*/criteria/**/*_train_sample*
+__pycache__/
+*.pyc
+.DS_Store

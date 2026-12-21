@@ -1,0 +1,1176 @@
+{
+    "dbpedia": {
+        "layer 2": {
+            "agent, coach, college coach||agent, sports manager, soccer manager": {
+                "layer": 2,
+                "gt": "agent, coach, college coach",
+                "pred": "agent, sports manager, soccer manager",
+                "class_a": "agent, coach, college coach",
+                "class_b": "agent, sports manager, soccer manager",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "college coach is about American college basketball coaches and athletic directors tied to NCAA and Division I/II men’s or women’s programs, whereas soccer manager is about English and other association-football managers and former players at club, national-team, or academy level. college coach documents center on head basketball coach, assistant coach promoted to head coach, conference titles, NCAA tournament runs, and national championships, whereas soccer manager documents use football manager, head coach, centre back, goalkeeper, U-19/U-20/U-21, FA Cup, Premier League, and World Cup language. college coach often includes former college players who became university basketball coaches and later athletic directors, whereas soccer manager usually features retired pros who moved into managing club sides or national teams. college coach excludes football and ice hockey coaches, while soccer manager excludes non-football sports entirely."
+            },
+            "agent, racing driver, formula one racer||agent, racing driver, river": {
+                "layer": 2,
+                "gt": "agent, racing driver, formula one racer",
+                "pred": "agent, racing driver, river",
+                "class_a": "agent, racing driver, formula one racer",
+                "class_b": "agent, racing driver, river",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "formula one racer is about former racing drivers and occasional racing car constructors linked to Formula One Grands Prix, whereas river is about named rivers, creeks, runs, brooks, swamps, and other tributaries with flow and watershed details. formula one racer documents focus on motorsport terms like Grand Prix, qualifying, championship points, Formula Two/Three/3000, CART, and sports cars, whereas river documents describe source, mouth, tributaries, drainage basin, and confluences into larger rivers. formula one racer often highlights short or one-off careers, no points, retirements, or failed starts, whereas river consistently gives geographic course information such as counties, towns, directions, and nearby landmarks. formula one racer may include racing car constructors like LDS or Veritas, whereas river may include dams, parks, geology, or archaeological notes along a watercourse."
+            },
+            "agent, person, office holder||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, politician, member of parliament",
+                "count": 3,
+                "rate": 0.3,
+                "criteria": "office holder is broader biographical coverage of political officeholders across many levels and systems—provincial MLAs, senators, peers, commissioners, first ladies, vice governors, cabinet figures, and even other non-Westminster roles—whereas member of parliament is focused on elected parliamentarians in Westminster-style lower houses such as the Canadian House of Commons, Australian House of Representatives, and UK Parliament. office holder entries often center on office progression, ministries, constituencies, and major actions, while member of parliament entries more consistently emphasize election results, riding/division/constituency representation, party label, and parliamentary terms. office holder can include municipal, executive, or upper-house political figures and related political biographies, whereas member of parliament excludes senators, municipal-only figures, and cabinetless local officeholders. office holder documents also sometimes feature figures whose main political identity is tied to other political institutions or ceremonial roles, while member of parliament documents are specifically about MPs who won and lost seats in national parliamentary elections."
+            },
+            "agent, artist, fashion designer||agent, person, business person": {
+                "layer": 2,
+                "gt": "agent, artist, fashion designer",
+                "pred": "agent, person, business person",
+                "class_a": "agent, artist, fashion designer",
+                "class_b": "agent, person, business person",
+                "count": 3,
+                "rate": 0.3,
+                "criteria": "fashion designer is centered on fashion designers, couturiers, and lingerie or couture-house founders such as Givenchy, Oscar de la Renta, and Reem Alasadi, whereas business person is centered on businesspeople and entrepreneurs who hold titles like founder, CEO, chairman, president, or board member. fashion designer documents describe people making clothing, wardrobes, dresses, and eponymous fashion houses, whereas business person documents describe people running firms such as Rohm and Haas, H&M, Intel, International Paper, and Sytel. fashion designer often links to style capitals like Paris, London, New York, and Tokyo and to clients like Audrey Hepburn or Jacqueline Kennedy, whereas business person links to corporate leadership, acquisitions, and business organizations. fashion designer may mention a designer who is also a model or costume designer, but the main identity is still fashion creation, whereas business person is defined by commercial management and ownership rather than design of apparel."
+            },
+            "agent, athlete, martial artist||agent, person, religious": {
+                "layer": 2,
+                "gt": "agent, athlete, martial artist",
+                "pred": "agent, person, religious",
+                "class_a": "agent, athlete, martial artist",
+                "class_b": "agent, person, religious",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "martial artist centers on mixed martial arts and combat-sport competitors, with recurring terms like UFC, Bellator, PRIDE, Strikeforce, Glory, weight classes, and champion or contender records, whereas religious centers on religious figures such as monks, priests, abbots, abbesses, deans, and lay disciples tied to Buddhist, Jain, or Christian traditions. martial artist bios emphasize fighting organizations, divisions, titles, and match histories, whereas religious bios emphasize ordination, temple or abbey roles, sect or lineage, and spiritual teaching. martial artist often includes kickboxing and MMA competition across promotions, whereas religious highlights practices and scholarship such as sesshin, retreat direction, jhanas, and Sallekhana. martial artist documents describe athletes and coaches in active combat careers, whereas religious documents describe religious teachers, superiors, saints, and monastic leaders."
+            },
+            "agent, politician, member of parliament||agent, politician, mayor": {
+                "layer": 2,
+                "gt": "agent, politician, member of parliament",
+                "pred": "agent, politician, mayor",
+                "class_a": "agent, politician, member of parliament",
+                "class_b": "agent, politician, mayor",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "member of parliament centers on MPs in national or federal parliaments—such as the House of Commons, Westminster, or the Australian House of Representatives—elected from ridings, divisions, or constituencies, whereas mayor centers on municipal officeholders like mayors, aldermen, and city commissioners in specific cities or communes. member of parliament documents usually emphasize party affiliation and parliamentary terms in elections and re-elections, whereas mayor documents emphasize local government posts and city service periods such as “mayor of Victoria,” “Mayor of Cupertino,” or “member of the city council.” member of parliament figures are identified mainly by their seat in parliament and national opposition or government careers, whereas mayor figures are identified mainly by executive municipal roles and local council careers. member of parliament may include former mayors only when the defining role is still MP status, whereas mayor is built around the mayoral office itself, often alongside alderman, commission, or council service."
+            },
+            "agent, cleric, christian bishop||agent, person, religious": {
+                "layer": 2,
+                "gt": "agent, cleric, christian bishop",
+                "pred": "agent, person, religious",
+                "class_a": "agent, cleric, christian bishop",
+                "class_b": "agent, person, religious",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "christian bishop centers on Roman Catholic episcopal offices—bishops, archbishops, auxiliary or titular bishops, and prelates tied to dioceses like Radom, Manila, or Nueva Segovia—whereas religious centers on monks, abbots, abbesses, priests, and lay disciples in Buddhist, Jain, and related traditions. christian bishop documents usually stress consecration as a bishop and Church offices, whereas religious documents emphasize ordination into a monk/priest role, abbey or temple leadership, and spiritual ranks such as abbbot, rōshi, arhat, or junior monk. christian bishop is identified by explicitly Catholic titles and church jurisdictions, whereas religious often includes sect or lineage terms like Theravada, Sōtō Zen, Rinzai, Benedictine, or Jain orders and practices like jhanas and Sallekhana. christian bishop excludes Protestant and generic clergy, whereas religious includes Christian religious superiors only when they are part of the broader monastic/spiritual tradition rather than episcopal hierarchy."
+            },
+            "agent, broadcaster, broadcast network||agent, broadcaster, radio station": {
+                "layer": 2,
+                "gt": "agent, broadcaster, broadcast network",
+                "pred": "agent, broadcaster, radio station",
+                "class_a": "agent, broadcaster, broadcast network",
+                "class_b": "agent, broadcaster, radio station",
+                "count": 3,
+                "rate": 0.3,
+                "criteria": "broadcast network is centered on public-service broadcasting organizations and networks such as public television, public radio, international services, and PEG/community access systems funded by licence fees, grants, or government support, whereas radio station is centered on individual radio stations and syndicated radio programmes identified by call letters, FM/AM frequencies, licensed cities, markets, and ownership. broadcast network documents usually describe whole broadcasters, channel groups, or network services like ARD, RTSH, or public TV stations, whereas radio station documents usually describe station listings like KENN, WYFM, or KXRZ and their daily formats, affiliates, and simulcasts. broadcast network often includes television, mixed radio/TV, or satellite public-service outlets, whereas radio station is overwhelmingly radio-only, covering terrestrial, internet, and syndicated radio formats. broadcast network emphasizes a mandate for public, educational, cultural, or government-access programming, whereas radio station emphasizes format and distribution details such as Top 40, classic rock, news talk, urban AC, and community radio."
+            },
+            "agent, person, playboy playmate||agent, person, play": {
+                "layer": 2,
+                "gt": "agent, person, playboy playmate",
+                "pred": "agent, person, play",
+                "class_a": "agent, person, playboy playmate",
+                "class_b": "agent, person, play",
+                "count": 8,
+                "rate": 0.8,
+                "criteria": "playboy playmate is about Playboy Playmates—monthly Playmate of the Month profiles, centerfolds, Bunnies, and later appearances in Playboy videos, television, clubs, or related editions—whereas play is about stage plays and theatre works identified by playwrights, premieres, and plot summaries. playboy playmate documents name individual models and actresses through issues like “June 1960,” “August 1964,” or “December 2001,” whereas play documents name dramatic titles such as *Hapgood*, *Ruined*, or *The Bacchae* and describe theatrical production history. playboy playmate often links a person’s Playboy fame to modeling or entertainment careers, whereas play centers on fictional dramatic content, characters, and themes like espionage, war, relationships, or prison. playboy playmate includes list entries for Playboy Playmates of a year, whereas play includes full-length or short comic/serious plays first performed at theatres such as the Tricycle Theatre or the West End."
+            },
+            "agent, organisation member, sports team member||sports season, sports team season, soccer club season": {
+                "layer": 2,
+                "gt": "agent, organisation member, sports team member",
+                "pred": "sports season, sports team season, soccer club season",
+                "class_a": "agent, organisation member, sports team member",
+                "class_b": "sports season, sports team season, soccer club season",
+                "count": 3,
+                "rate": 0.3,
+                "criteria": "sports team member is about men’s collegiate soccer programs and championships—teams tied to universities, conferences like the Atlantic 10, Conference USA, or CIS, and items such as coaches, home fields, NCAA/CIS finals, and titles—whereas soccer club season is about English football club season articles for a specific club and season, centered on league level, promotion/relegation, points, and cup runs. sports team member documents usually name a school mascot or institution and describe an intercollegiate varsity team, whereas soccer club season documents are titled by a club plus a season year and summarize that club’s campaign. sports team member often focuses on championship history and national tournament finals, whereas soccer club season tracks one season’s competition in the league and cups, including standings, managers, and transfers. sports team member is college-level association football/soccer, whereas soccer club season is professional club football in English-season format."
+            },
+            "agent, coach, college coach||agent, gridiron football player, american football player": {
+                "layer": 2,
+                "gt": "agent, coach, college coach",
+                "pred": "agent, gridiron football player, american football player",
+                "class_a": "agent, coach, college coach",
+                "class_b": "agent, gridiron football player, american football player",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "college coach is built around American college basketball bios—head coaches, assistant coaches promoted to the top job, and later athletic directors tied to NCAA Division I/II programs, conference titles, and national championships—whereas american football player is built around football bios of former NFL players and coaches with positions like quarterback, linebacker, kicker, punter, or offensive lineman. college coach documents emphasize university basketball roles such as head basketball coach, women’s basketball coach, and athletic director, whereas american football player documents emphasize college football, NFL teams, draft status, and pro playing careers. college coach often includes school-specific coaching records and tournament results like Division II titles and conference championships, whereas american football player centers on player career trajectories across the NFL, AFL, or USFL and coaching stints in professional football. college coach may mention a former player becoming a basketball coach or administrator, whereas american football player typically describes a football player/coordinator/head coach with college-football and professional football history."
+            },
+            "agent, broadcaster, broadcast network||agent, broadcaster, television station": {
+                "layer": 2,
+                "gt": "agent, broadcaster, broadcast network",
+                "pred": "agent, broadcaster, television station",
+                "class_a": "agent, broadcaster, broadcast network",
+                "class_b": "agent, broadcaster, television station",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "broadcast network is made up of public-service broadcasters and community access outlets—national or local radio/TV organizations like ARD, RTSH, Magyar Televízió, or EBCTV—whereas television station is made up of subscription, pay-TV, or cable networks and blocks like ONTV, CNN International Asia Pacific, MTV Ireland, and BET Soul. broadcast network documents repeatedly emphasize licence fees, government funding, public broadcaster status, and mandates for educational, cultural, or government-access programming, whereas television station documents emphasize cable, satellite, IPTV, or digital pay-TV distribution and ownership by commercial media groups such as Viacom, Fox, or CNN. broadcast network often describes stations and networks that run multiple public radio and television services, regional member broadcasters, or international public services, whereas television station focuses on branded entertainment channels or programming blocks carrying movies, comedy, music, kids’ shows, news, sports, or adult fare. broadcast network includes over-the-air broadcast institutions and PEG/community cable access channels, whereas television station excludes terrestrial affiliates and low-power broadcast stations and instead centers on subscription channel feeds and channel brands."
+            },
+            "agent, sports manager, soccer manager||agent, athlete, soccer player": {
+                "layer": 2,
+                "gt": "agent, sports manager, soccer manager",
+                "pred": "agent, athlete, soccer player",
+                "class_a": "agent, sports manager, soccer manager",
+                "class_b": "agent, athlete, soccer player",
+                "count": 4,
+                "rate": 0.4,
+                "criteria": "soccer manager is mostly about football managers and coaches—often women, youth-team bosses, academy coaches, or former players turned head coach—whereas soccer player is mostly about former association football players whose biographies center on their playing career, caps, goals, academy moves, loans, and league appearances. soccer manager documents repeatedly use coaching terms like manager, head coach, assistant coach, U-19/U-20/U-21, and national-team or club coaching roles, whereas soccer player documents emphasize positions and playing history such as midfielder, forward, striker, centre-back, debut, loan, caps, goals, and international appearances. soccer manager often includes long spells in management at clubs or national sides, whereas soccer player often reads like a player profile with only occasional coaching later on. soccer manager also commonly features women’s football and youth-national-team leadership, whereas soccer player is mainly men’s player biographies from club and international football."
+            },
+            "event, tournament, womens tennis association tournament||event, tournament, tennis tournament": {
+                "layer": 2,
+                "gt": "event, tournament, womens tennis association tournament",
+                "pred": "event, tournament, tennis tournament",
+                "class_a": "event, tournament, womens tennis association tournament",
+                "class_b": "event, tournament, tennis tournament",
+                "count": 4,
+                "rate": 0.4,
+                "criteria": "womens tennis association tournament is mainly about defunct or historical pro tennis tournaments identified by the tour they belonged to, the years they were held, and the host city/venue, whereas tennis tournament is about specific tournament editions or recurring open/challenger/circuit events with edition counts and dated week-long runs. womens tennis association tournament documents often emphasize that the event is discontinued and named as a legacy tournament like a WCT, Grand Prix, or old WTA/ITF event, whereas tennis tournament documents usually describe current or recurring ATP Challenger, WTA Tour, or ITF Women’s Circuit tournaments with numbering such as “11th edition” or “first edition.” womens tennis association tournament entries tend to frame the tournament as a historical object tied to surface and location, whereas tennis tournament entries more often foreground branding and circuit level, such as “Challenger,” “International,” or “ITF Women’s Circuit,” at a specific venue. womens tennis association tournament excludes non-tennis events and tennis organizations, whereas tennis tournament stays within active professional tennis event listings and their editions."
+            },
+            "work, cartoon, anime||work, software, video game": {
+                "layer": 2,
+                "gt": "work, cartoon, anime",
+                "pred": "work, software, video game",
+                "class_a": "work, cartoon, anime",
+                "class_b": "work, software, video game",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "anime is centered on Japanese anime television series, OVAs, movie sequels, and promotional shorts like Robotech, Digimon Data Squad, Gundam Evolve, and GoShogun, whereas video game is centered on Japanese-developed console and portable video games and their release histories, remakes, ports, and sequels like Pokémon Gold and Silver, Crisis Core: Final Fantasy VII, and Sin and Punishment. anime documents repeatedly describe broadcast anime studios, TV runs, and franchise adaptations, whereas video game documents repeatedly name platforms such as Game Boy Advance, Game Boy Color, SNES, N64, PSP, WiiWare, Virtual Console, and PlayStation Network. anime often includes terms like mecha, super robot, magical girl, and boys’ love visual novel adaptations only when they are anime works, whereas video game includes RPGs, beat-em-ups, shooters, puzzle games, and sports games as playable software. anime entries may mention manga or games as source material, but the category still focuses on the animated series or OVA itself, whereas video game focuses on the game title itself and how it was released, remade, or ported across consoles."
+            },
+            "agent, person, model||agent, person, beauty queen": {
+                "layer": 2,
+                "gt": "agent, person, model",
+                "pred": "agent, person, beauty queen",
+                "class_a": "agent, person, model",
+                "class_b": "agent, person, beauty queen",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "model is centered on fashion-model identity—international runways, campaigns, Victoria’s Secret Angels, supermodels, and model-plus roles like actress, host, singer, photographer, or philanthropist—whereas beauty queen is centered on beauty pageant titles and representation, such as Miss USA, Miss World, Miss Universe, Miss International, Miss Earth, and national state or country crowns. model documents usually lead with modeling careers and then add pageant notes if present, whereas beauty queen documents usually lead with winning a crown and then mention the person’s later work as a model, actress, singer, or public figure. model often emphasizes fashion-industry labels like “fashion model,” “supermodel,” “international runways,” “campaigns,” and “Sports Illustrated Swimsuit Issue,” whereas beauty queen emphasizes contest terminology like “beauty queen,” “pageant contestant,” “titleholder,” “represented Minnesota/Philippines/Turkey/Colombia,” and “won Miss X.” model includes broader celebrity profiles where modeling is central but not necessarily tied to a specific pageant win, whereas beauty queen is specifically built around the pageant pathway from state or national preliminaries to international competition."
+            },
+            "agent, person, beauty queen||agent, person, model": {
+                "layer": 2,
+                "gt": "agent, person, beauty queen",
+                "pred": "agent, person, model",
+                "class_a": "agent, person, beauty queen",
+                "class_b": "agent, person, model",
+                "count": 3,
+                "rate": 0.3,
+                "criteria": "beauty queen is centered on women whose documents explicitly hinge on a specific beauty pageant title and the next step of representing a state, country, or region in Miss USA, Miss Universe, Miss World, Miss International, Miss Earth, or related preliminaries, whereas model more often mixes pageant titles with fashion modeling, runway/campaign work, and broader entertainment roles. beauty queen entries usually foreground the exact crown won and the pageant path itself, while model entries often foreground “model,” “supermodel,” “fashion model,” or “Victoria’s Secret Angel” as the primary identity, with pageants as one credential among others. beauty queen commonly features national or state titleholders like Miss Minnesota USA, Miss Pennsylvania USA, Miss Turkey, Miss Thailand, or Miss Huila who advance to an international contest, whereas model includes models and media figures who may have pageant experience but are not defined mainly by that competition route. beauty queen documents tend to read like pageant biographies built around winning and representing, whereas model documents more often read like modeling and celebrity profiles where pageant titles are secondary to a modeling career."
+            },
+            "agent, organisation, public transit system||place, route of transportation, railway line": {
+                "layer": 2,
+                "gt": "agent, organisation, public transit system",
+                "pred": "place, route of transportation, railway line",
+                "class_a": "agent, organisation, public transit system",
+                "class_b": "place, route of transportation, railway line",
+                "count": 4,
+                "rate": 0.4,
+                "criteria": "public transit system is about narrow-gauge tramways and small isolated railroads—often 2 ft to 3 ft gauge, serving mines, ghost towns, or short local links with steam, horse, or antique rolling stock—whereas railway line is about the rail line or service itself, such as a named railway, branch, commuter route, metro line, or regional line with termini, junctions, stations, operators, and opening/closure dates. public transit system usually centers on historic narrow-gauge operations, stub switches, link-and-pin couplers, or isolated common-carrier lines, whereas railway line commonly describes standard route terminology like branches, through services, electrification, and line lengths between named places. public transit system often includes tramways and heritage-leaning systems that may be street-running or locally confined, whereas railway line includes the full range of operational rail services from commuter and freight lines to metro and rapid-transit routes. public transit system exclusions matter: it avoids heavy standard-gauge intercity, metro, high-speed, and automated people-mover systems, whereas railway line readily includes metro, rapid transit, regional passenger, commuter, and freight lines such as the Red Line, Metra Electric District, or ICE-style services."
+            },
+            "agent, person, monarch||agent, person, noble": {
+                "layer": 2,
+                "gt": "agent, person, monarch",
+                "pred": "agent, person, noble",
+                "class_a": "agent, person, monarch",
+                "class_b": "agent, person, noble",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "monarch centers on sovereign rulers themselves—kings, shahs, emperors, zaques, maharajas, and counts whose biographies focus on reign dates, accessions, capitals, conquests, alliances, tribute, and succession disputes—whereas noble centers on nobles and dynasts whose records emphasize birth, parentage, marriages, children, court offices, and inherited titles. monarch documents usually place the person in direct rule over a realm or city-state like Babylonia, Shirvan, Holland, or Indore, whereas noble documents more often describe aristocratic rank within a royal house, such as duke’s son, count’s wife, baron, prince, bishop, or court officeholder. monarch frequently highlights wars, coups, rival claimants, and being “succeeded by” someone after a throne contest, whereas noble more often highlights lineage, marital alliances, and offices like Lord Chamberlain, treasurer, co-regent, or archbishop rather than active kingship. monarch figures are identified as the principal monarch of a polity, whereas noble figures may be powerful and high-born but are usually secondary to a ruling dynasty or attached to service in an imperial or royal court."
+            },
+            "event, societal event, convention||event, societal event, music festival": {
+                "layer": 2,
+                "gt": "event, societal event, convention",
+                "pred": "event, societal event, music festival",
+                "class_a": "event, societal event, convention",
+                "class_b": "event, societal event, music festival",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "convention is centered on fan, youth, arts, gaming, film, and science-fiction conventions or cultural festivals with guests of honor, chairmen, exhibitors, screenings, dōjinshi markets, or themed activities, whereas music festival is centered on music festivals and concert series with headliners, stages, bands, concerts, and song contests. convention documents often name convention venues like convention centers and hotels and use terms such as Worldcon, comic market, youth festival, or genre film festival, whereas music festival documents repeatedly describe weekend-long or annual music events in cities like Saint-Malo, Rudolstadt, Madrid, or Quebec. convention’s programming is broader and mixed—panels, contests, screenings, exhibitors, and cultural spectacle—whereas music festival’s programming is mainly live performance-oriented, built around acts, concerts, and multiple stages. convention includes non-music fandom and genre-media gatherings like sci-fi conventions and gaming expos, whereas music festival excludes those and focuses on rock, folk, world, pop, metal, or contemporary classical music events."
+            },
+            "agent, person, philosopher||agent, writer, poet": {
+                "layer": 2,
+                "gt": "agent, person, philosopher",
+                "pred": "agent, writer, poet",
+                "class_a": "agent, person, philosopher",
+                "class_b": "agent, writer, poet",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "philosopher centers on philosophers and philosopher-scholars—usually university professors, deans, or directors—writing in analytic, political, ethics, social philosophy, philosophy of science, epistemology, or philosophy of language, whereas poet centers on English-language poets, storytellers, and verse writers whose main identity is poetic or bardic. philosopher documents commonly feature academic research topics like rational choice, democratic theory, equality, civil disobedience, naturalized epistemology, and Stoicism, whereas poet documents foreground poems, sonnets, verse collections, strict metres, and literary awards or magazines. philosopher often includes institutional roles such as professor of philosophy, chair, or center director, whereas poet more often notes birthplace, residence, poetic school, or cultural bodies like Friendly Street Poets and Gorseth Kernow. philosopher can include philosopher-writers only when philosophy is their primary contribution, whereas poet includes author-poets, storytellers, and other verse specialists whose notability is chiefly literary rather than philosophical."
+            },
+            "agent, actor, adult actor||agent, person, business person": {
+                "layer": 2,
+                "gt": "agent, actor, adult actor",
+                "pred": "agent, person, business person",
+                "class_a": "agent, actor, adult actor",
+                "class_b": "agent, person, business person",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "adult actor is centered on pornographic actors, actresses, models, and adult-film credits—often marked by stage names, “first scene,” AVN Hall of Fame, Venus Awards, Penthouse, Nikkatsu, or Wicked Pictures—whereas business person is centered on businesspeople and entrepreneurs with roles like founder, CEO, chairman, president, or board member. adult actor documents usually describe adult entertainment careers, softcore or pink film work, and occasional crossover into TV hosting or celebrity boxing, whereas business person documents describe company leadership, startup founding, acquisitions, and corporate governance. adult actor entries often mention retirement from the adult industry, contracts, or specific adult magazines and studios, whereas business person entries emphasize firms such as Rohm and Haas, Intel, International Paper, Sytel, or venture-backed startups. adult actor is about on-screen performance in the adult entertainment industry, whereas business person is about commercial ownership and executive management in business organizations."
+            },
+            "agent, person, philosopher||agent, writer, historian": {
+                "layer": 2,
+                "gt": "agent, person, philosopher",
+                "pred": "agent, writer, historian",
+                "class_a": "agent, person, philosopher",
+                "class_b": "agent, writer, historian",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "philosopher is made up of philosophers and philosopher-scholars who write and teach in areas like ethics, political philosophy, rational choice, epistemology, philosophy of science, language, and Stoicism, whereas historian is made up of academic historians whose work centers on specific historical fields such as dance history, Jewish history, labor history, New England church history, medieval/Mongol history, and Spanish colonial borderlands. philosopher documents typically emphasize university philosophy posts, chairs, centers, and traditions like analytic or social philosophy, whereas historian documents emphasize professor emeritus status, history departments, and archival or book-based historical scholarship. philosopher often includes thinkers known for arguments or theories about democracy, equality, civil disobedience, meaning, and science, whereas historian focuses on reconstructing past people, places, and periods through specialized historical research and monographs. philosopher may include figures who are also essayists or political thinkers only when philosophy is their primary identity, whereas historian excludes philosophers and instead profiles historians who are explicitly identified by their historical specialty."
+            },
+            "agent, group, band||work, musical work, album": {
+                "layer": 2,
+                "gt": "agent, group, band",
+                "pred": "work, musical work, album",
+                "class_a": "agent, group, band",
+                "class_b": "work, musical work, album",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "band is about South Korean K-pop girl groups formed by producers under entertainment labels, with fixed small female lineups, studio albums and singles, and overseas/language-version promotion, whereas album is about music albums as releases, with terms like “second studio album,” “compilation album,” “live box set,” and “reissued” taking center stage. band documents describe artist bios, lineup changes, debut years, and market expansion, whereas album documents describe the album itself, its label, release date, track listing, singles, sales, certifications, and critical reception. band often emphasizes retro dance-pop, R&B, and versions in Chinese or Japanese, whereas album spans many genres but focuses on an album’s format and discography position rather than a pop group’s identity. band is a performer category, whereas album is a release category."
+            },
+            "agent, person, playboy playmate||agent, person, model": {
+                "layer": 2,
+                "gt": "agent, person, playboy playmate",
+                "pred": "agent, person, model",
+                "class_a": "agent, person, playboy playmate",
+                "class_b": "agent, person, model",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "playboy playmate is centered on Playboy-specific honors—“Playmate of the Month,” “Playmate of the Year,” centerfolds, Bunnies, and later Playboy videos or club appearances—whereas model is centered on fashion modeling and beauty-pageant titles like Miss Norway Universe, Miss Turkey, Miss Israel, Miss World/Universe/Earth, and Victoria’s Secret Angel. playboy playmate documents usually name the exact Playboy issue and pictorial, whereas model documents emphasize runway, campaigns, magazines, pageants, or ambassador roles rather than a Playboy publication. playboy playmate women are often described as models who became actresses or TV personalities after Playboy fame, whereas model women are primarily fashion models, supermodels, or pageant contestants whose modeling or titleholding is the main identity. playboy playmate includes Playboy club Bunnies and “Playmates” lists by year, whereas model includes titleholders, beauty queens, and international model bios with no Playboy connection."
+            },
+            "place, infrastructure, airport||agent, organisation, military unit": {
+                "layer": 2,
+                "gt": "place, infrastructure, airport",
+                "pred": "agent, organisation, military unit",
+                "class_a": "place, infrastructure, airport",
+                "class_b": "agent, organisation, military unit",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "airport is about named airports and airfields with aviation identifiers and infrastructure details—things like IATA/ICAO/FAA codes, terminals, runways, passenger enplanements, ownership, and locations serving a town or region—whereas military unit is about military units and formations with service-record details such as battalions, regiments, divisions, squadrons, wings, activation and inactivation dates, assignments, and campaigns. airport documents describe public or private-use aerodromes like international airports, municipal fields, and water aerodromes, whereas military unit documents describe organized fighting units like reconnaissance groups, bombardment squadrons, infantry divisions, and guerrilla battalions. airport may mention airport authorities, hubs, or airline service, whereas military unit focuses on lineage, redesignations, theaters, and wartime operations. airport can include military airfields only when they function as airports for civil aviation, whereas military unit includes military bases only as part of a unit’s operational history, not as the subject itself."
+            },
+            "agent, actor, adult actor||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, actor, adult actor",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, actor, adult actor",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "adult actor is made up of pornographic actors and actresses, often identified by stage names, “first scene” credits, contract labels, AVN Hall of Fame or Venus Awards, and adult-studio names like Nikkatsu, Penthouse, or Wicked Pictures, whereas member of parliament is made up of elected parliamentarians whose documents center on being MPs in Westminster, the Canadian House of Commons, or the Australian House of Representatives. adult actor documents repeatedly mention adult-film genres and career moves within pornography, such as softcore, pink film, Roman Porno, mainstream crossover, or celebrity boxing and TV hosting, whereas member of parliament documents focus on electoral history, riding or constituency names, party affiliation, and terms in office. adult actor people are described as performers, models, or former performers, whereas member of parliament people are described as politicians, party members, and officeholders. adult actor entries often note retirement from the adult industry or specific film-industry milestones, whereas member of parliament entries emphasize when they were first elected, re-elected, defeated, or served in parliament."
+            },
+            "place, satellite, artificial satellite||event, olympics, olympic event": {
+                "layer": 2,
+                "gt": "place, satellite, artificial satellite",
+                "pred": "event, olympics, olympic event",
+                "class_a": "place, satellite, artificial satellite",
+                "class_b": "event, olympics, olympic event",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "artificial satellite is about spacecraft and satellites—such as Progress resupply craft, reconnaissance satellites, Sun-observing satellites, and space probes—described by launch rockets, orbit, docking, deorbiting, payloads, and operators, whereas olympic event is about Olympic events like wrestling weight classes, sailing classes, fencing, judo, and athletics contests described by gender, class, venue, dates, nations, and medals. artificial satellite documents center on vehicles in space, with terms like spacecraft, satellite, probe, cosmonaut, and launch vehicle, whereas olympic event documents center on one competition within the Summer Olympics programme, with terms like event, competition, tournament, and competitors. artificial satellite often includes orbital behavior and mission operations such as docking, low Earth orbit, apogee, and burnup, whereas olympic event focuses on rules and format such as weight limits, repechage, races, and qualification rounds. artificial satellite may mention science or communications payloads and resupply missions, whereas olympic event consistently names sporting disciplines and results rather than any spacecraft or mission hardware."
+            },
+            "place, natural place, volcano||place, natural place, mountain": {
+                "layer": 2,
+                "gt": "place, natural place, volcano",
+                "pred": "place, natural place, mountain",
+                "class_a": "place, natural place, volcano",
+                "class_b": "place, natural place, mountain",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "volcano is mostly about volcanic mountains and volcanoes identified by volcanic morphology—stratovolcanoes, domes, volcanic complexes, lava flows, craters, fumaroles, hot springs, and eruption history—whereas mountain is mostly about named mountain peaks and ridges described by elevation, district/region, nearby summits, and route or place-location details. volcano entries often emphasize volcanic activity in Japan, Chile–Bolivia, Alaska, Vanuatu, and similar settings, whereas mountain entries are concentrated in upland place articles, especially Peruvian Andes mountains with Quechua/Aymara names and alternate spellings. volcano documents commonly mention active or Holocene/Pleistocene volcanism, geothermal features, and volcanic fields, whereas mountain documents usually omit volcanic processes and instead focus on summits, cols, ranges, or local geography. volcano also includes explicitly volcanic landforms like shield volcanoes, lava domes, and volcanic fields, whereas mountain includes nonvolcanic mountains, promontories, and huts that are simply mapped as named elevated places."
+            },
+            "work, musical work, artist discography||work, musical work, album": {
+                "layer": 2,
+                "gt": "work, musical work, artist discography",
+                "pred": "work, musical work, album",
+                "class_a": "work, musical work, artist discography",
+                "class_b": "work, musical work, album",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "artist discography is a full artist discography page that totals an act’s studio albums, live albums, compilation albums, EPs, singles, music videos/DVDs, and certifications, whereas album is an entry for one specific album release such as a “second studio album,” “full-length,” “live box set,” or “compilation album.” artist discography often frames the act itself and may mention members, debut era, or career context, whereas album centers on the album title, release date, label, and track listing. artist discography commonly compares many releases across a band’s catalog and includes counts like “ten studio albums” or “twenty-four singles,” whereas album focuses on one record’s singles, sales, and critical reception. artist discography may separate discography from videography or note other non-album media, whereas album is about the album as a release rather than the artist’s overall recording history."
+            },
+            "agent, british royalty, baronet||agent, person, business person": {
+                "layer": 2,
+                "gt": "agent, british royalty, baronet",
+                "pred": "agent, person, business person",
+                "class_a": "agent, british royalty, baronet",
+                "class_b": "agent, person, business person",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "baronet is built around hereditary British titles—“1st Baronet,” “5th Baronet,” “of Harpham,” “of Arbury,” or “of Ewanville”—where the central fact is succession to a baronetcy and family estates, whereas business person centers on American business leadership roles such as chairman, CEO, president, founder, or board member. baronet documents usually foreground lineage, heirs, marriages, and inheritance of the title or estate, whereas business person documents foreground careers inside companies like Rohm and Haas, International Paper, Intel, or Sytel. baronet figures may also be MPs, landowners, soldiers, or diplomats, but those roles are secondary to the baronetcy, whereas business person figures are defined primarily by commercial ownership, corporate management, and entrepreneurship. baronet entries often name a territorial designation tied to a family seat, while business person entries usually name a firm, startup, or professional office instead of a hereditary place-based title."
+            },
+            "agent, group, band||agent, musical artist, classical music artist": {
+                "layer": 2,
+                "gt": "agent, group, band",
+                "pred": "agent, musical artist, classical music artist",
+                "class_a": "agent, group, band",
+                "class_b": "agent, musical artist, classical music artist",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "band is made up of South Korean K-pop girl groups or small female bands formed by a producer under an entertainment label, whereas classical music artist is made up of individual classical or concert pianists with solo-performance biographies. band profiles emphasize group lineups, studio albums and singles, and pop styles like retro dance-pop or R&B, whereas classical music artist profiles emphasize one pianist’s training at academies or conservatories, competitions, and recital or orchestral performance. band often mentions overseas pop promotion in the US, China, or Japan and language versions of songs, whereas classical music artist centers on concert careers, recordings, jury work, teaching posts, and master classes. band documents are about idol groups and bands, whereas classical music artist documents are about musicians whose primary identity is performing the piano, including fortepiano or specialist classical repertory."
+            },
+            "work, musical work, artist discography||agent, group, band": {
+                "layer": 2,
+                "gt": "work, musical work, artist discography",
+                "pred": "agent, group, band",
+                "class_a": "work, musical work, artist discography",
+                "class_b": "agent, group, band",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "artist discography is a discography page focused on cataloguing release counts and formats—studio albums, live albums, compilations, EPs, singles, music videos/DVDs, and certifications—whereas band is about South Korean or other idol girl groups and bands, emphasizing producer-formed lineups, K-pop label debuts, and member composition. artist discography documents center on discographies for rock, pop, R&B, dance, new wave, alternative/post-rock, and post-hardcore acts, whereas band documents center on fixed small-lineup female vocal groups formed under entertainment labels in the 2000s. artist discography regularly lists chart positions, sales, and certification achievements for albums and singles, whereas band more often mentions debut years, overseas promotions, and language versions such as Chinese or Japanese releases. artist discography includes mixed rock and non-idol acts like alternative bands, hard rock quartets, and post-rock collectives, whereas band excludes rock/metal acts and is specifically pop idol girl-group territory."
+            },
+            "agent, cleric, saint||agent, person, religious": {
+                "layer": 2,
+                "gt": "agent, cleric, saint",
+                "pred": "agent, person, religious",
+                "class_a": "agent, cleric, saint",
+                "class_b": "agent, person, religious",
+                "count": 2,
+                "rate": 0.2,
+                "criteria": "saint is centered on Christian holy figures—saints, blesseds, venerables, martyrs, bishops, nuns, monks, abbots, hermits, and patron saints—where the entries usually emphasize canonization or beatification status, feast days, dioceses, martyrdom, and miracle or legend traditions, whereas religious covers monks, priests, abbesses, abbots, and lay disciples in Buddhist, Jain, Catholic, and related traditions, with much more focus on ordination, monastery or temple roles, sects or lineages, teaching, councils, texts, and practices like jhanas, sesshin, or Sallekhana. saint often includes saints from medieval and early Christian history and local patronal cults, whereas religious more often presents religious teachers and superiors across Buddhist and Jain settings, such as Theravada monks, Sōtō Zen priests, Rinzai abbots, and Jain scholars. saint entries frequently frame a person through sainthood, relics, conversion, and ecclesiastical recognition, whereas religious entries frame a person through religious office, spiritual instruction, scholarship, or meditation practice. saint excludes purely biblical figures and Marian devotions, while religious includes lay disciples, arhats, and modern monastic teachers alongside Catholic clergy."
+            },
+            "agent, sports team, basketball team||agent, sports team, handball team": {
+                "layer": 2,
+                "gt": "agent, sports team, basketball team",
+                "pred": "agent, sports team, handball team",
+                "class_a": "agent, sports team, basketball team",
+                "class_b": "agent, sports team, handball team",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "basketball team is about basketball clubs and teams—often European, city-based, and marked by basketball-specific labels like “BC,” “BK,” “Baloncesto,” “Euroleague,” “BIBL,” or “LEB Oro”—whereas handball team is about handball clubs and national teams using handball terms like “team handball,” “EHF Cup,” “Bundesliga,” “Elitserien,” and “national beach handball team.” basketball team documents usually describe basketball league participation, championships, sponsorship names, venues, and club dissolution status, whereas handball team documents focus on handball leagues, federations, national teams, and beach handball competitions. basketball team often includes club/franchise naming patterns tied to basketball organizations and local language prefixes, whereas handball team more often uses handball club forms like HSG, RK, IFK, SCM, or explicit national team wording. basketball team should not be confused with other sports such as korfball, while handball team is consistently centered on handball and its variants, including women’s teams and beach handball."
+            },
+            "agent, company, brewery||place, venue, theatre": {
+                "layer": 2,
+                "gt": "agent, company, brewery",
+                "pred": "place, venue, theatre",
+                "class_a": "agent, company, brewery",
+                "class_b": "place, venue, theatre",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "brewery is made up of breweries and brewing companies that produce beer or specific beer styles like lambic, Kölsch, or lager, whereas theatre is made up of theatres, music venues, opera/ballet houses, and arts centres used for live performance and concerts. brewery documents repeatedly mention founders, brewery names, brewing company status, and products like signature beers, whereas theatre documents emphasize seat counts, stages, auditoriums, and performance programming. brewery entries are identified by brewery location and awards for beer production, whereas theatre entries are identified by historic-building status, architects, opening dates, and venue ownership or lease. brewery is about making beer as the defining function, whereas theatre is about hosting shows, plays, vaudeville, movies, or community arts."
+            },
+            "agent, british royalty, baronet||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, british royalty, baronet",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, british royalty, baronet",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "baronet is about hereditary titled baronets and baronetcies—people identified as “Sir,” “1st/2nd/5th Baronet,” with succession through family lines, estates, and territorial designations like “of Arbury” or “of Slough,” whereas member of parliament is about elected parliamentarians defined by their MP careers, constituencies, election results, and party labels. baronet documents repeatedly emphasize inheritance, succession, and family titles, while member of parliament documents emphasize first elected, re-elected, defeated, and terms in the House of Commons or Australian House of Representatives. baronet often includes landownership, baronetcy creation or extinction, and estate names such as Harpham, Walton d’Eiville, or Ewanville, whereas member of parliament centers on riding/division/constituency representation like Stroud, Winnipeg North, Blaxland, or Belfast West. baronet may mention parliamentary service, but only as part of a titled gentleman’s biography, whereas member of parliament’s core identity is the political office itself, with party affiliation such as Labour, Conservative, Liberal, Progressive, or SDLP."
+            },
+            "agent, volleyball player, beach volleyball player||agent, volleyball player, play": {
+                "layer": 2,
+                "gt": "agent, volleyball player, beach volleyball player",
+                "pred": "agent, volleyball player, play",
+                "class_a": "agent, volleyball player, beach volleyball player",
+                "class_b": "agent, volleyball player, play",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "beach volleyball player is made up of beach volleyball player biographies—athletes described as men or women, often former indoor players, national-team members, Olympians, or FIVB/AVP/NORCECA competitors paired with a teammate in beach competition—whereas play is made up of English-language stage plays and theatre works identified by playwright, premiere venue, and plot. beach volleyball player documents repeatedly mention tournament results, medals, partnerships, and volleyball circuits, whereas play documents repeatedly mention acts of dramatists, world premieres, West End or theatre productions, and story summaries. beach volleyball player centers on sports figures from countries like Brazil, Canada, Cuba, Japan, Russia, Belgium, and the U.S., whereas play centers on written dramatic texts such as tragedies, comedies, and adaptations by playwrights like Ayckbourn, Stoppard, Nottage, and Euripides. beach volleyball player entries may note indoor volleyball backgrounds only as a precursor to beach careers, whereas play entries may include prison, espionage, fashion, or historical themes only as the subject matter of a play."
+            },
+            "agent, company, bus company||agent, organisation, public transit system": {
+                "layer": 2,
+                "gt": "agent, company, bus company",
+                "pred": "agent, organisation, public transit system",
+                "class_a": "agent, company, bus company",
+                "class_b": "agent, organisation, public transit system",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "bus company is about publicly owned or city-administered fixed-route bus systems and transit authorities that run services like ADA paratransit, Dial-A-Ride, or curb-to-curb demand response across a city and its nearby towns, whereas public transit system is about narrow-gauge railroads and tramways with 2 ft to 3 ft gauge, such as historic street tramways, isolated common-carrier rail lines, and heritage-leaning rail operations. bus company documents repeatedly describe municipal transit divisions, commissions, and authorities serving a local public transportation area, whereas public transit system documents describe rail lines and tram networks identified by gauge, track type, and railroad/tramway names. bus company commonly includes bus routes, transit centers, and contracted operations, whereas public transit system centers on rolling stock, trams, rail corridors, and rail terminology like railroad, tramway, line, and couplers. bus company is defined by public bus transit geography and administration, whereas public transit system is defined by rail-based vehicle and infrastructure characteristics, especially narrow gauge and historical local rail service."
+            },
+            "place, natural place, cave||place, building, museum": {
+                "layer": 2,
+                "gt": "place, natural place, cave",
+                "pred": "place, building, museum",
+                "class_a": "place, natural place, cave",
+                "class_b": "place, building, museum",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "cave is about natural subterranean caves and cave systems—limestone, dripstone, stalactite/stalagmite, fissure, deep chambers, passages, entrances, and cave lengths or depths—whereas museum is about museums and heritage centers that display and preserve regional history, archaeology, transport, architecture, or natural history. cave documents emphasize caves as landforms or protected show caves in places like Serbia, Germany, Nepal, the Tatras, California, Gibraltar, and the Wye Valley, whereas museum documents emphasize institutions housed in depots, palaces, neoclassical buildings, or museum sites. cave often includes exploration, discovery, prehistoric use, mining inside caves, and tourist-accessible cave circuits, whereas museum focuses on collections, exhibitions, archives, artifacts, sculptures, firearms, shipwreck finds, and dynasty-era ruins. cave is the cave itself, whereas museum is the interpretive museum or heritage center built around objects and history."
+            },
+            "agent, artist, comics creator||agent, company, publisher": {
+                "layer": 2,
+                "gt": "agent, artist, comics creator",
+                "pred": "agent, company, publisher",
+                "class_a": "agent, artist, comics creator",
+                "class_b": "agent, company, publisher",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "comics creator is made up of comic artists, cartoonists, manga artists, illustrators, pencillers, and comic book writers who create sequential comic works like manga, manhua, graphic novels, and self-published comic books, whereas publisher is made up of specialist publishers and university presses that publish books and pamphlets. comics creator figures are the creators of comic stories and visual storytelling, whereas publisher entities are the houses that issue those works or other focused imprints such as peerage and baronetage, illustrated fiction, academic/scientific literature, or conservative nonfiction. comics creator documents center on people credited with drawing or writing comics in magazines, anthologies, or creator-owned series, whereas publisher documents center on press names like Debrett’s, Caxton Press, Kensington, Aracne, and Alice James Books. comics creator should match the authorial comic-maker role, while publisher should match the publishing-institution role with a narrow subject or audience mission."
+            },
+            "agent, coach, college coach||agent, person, office holder": {
+                "layer": 2,
+                "gt": "agent, coach, college coach",
+                "pred": "agent, person, office holder",
+                "class_a": "agent, coach, college coach",
+                "class_b": "agent, person, office holder",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "college coach is about American college basketball coaches, often former players who became head coaches or athletic directors at NCAA Division I/II schools, whereas office holder is about politicians and officeholders such as MLAs, prime ministers, commissioners, senators, and party leaders. college coach documents center on basketball roles, school programs, conference titles, NCAA tournaments, and championships, whereas office holder documents center on elected or appointed political offices, legislatures, cabinets, parties, and constituencies. college coach frequently mentions coaching careers, promotions from assistant to head coach, and moves into athletics administration, whereas office holder traces career progression through government posts, parliamentary seats, and ministerial responsibilities. college coach excludes football and ice hockey coaches, while office holder excludes academic, college-presidency, and nonpolitical biographies."
+            },
+            "agent, artist, comedian||agent, writer, screen writer": {
+                "layer": 2,
+                "gt": "agent, artist, comedian",
+                "pred": "agent, writer, screen writer",
+                "class_a": "agent, artist, comedian",
+                "class_b": "agent, writer, screen writer",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "comedian is centered on stand-up comics and comedy performers who appear on stage, TV shows, sitcoms, sketch/club comedy, and comedy showbands, whereas screen writer is centered on screenwriters who write screenplays, scripts, pilots, and adaptations for films and television. comedian documents emphasize comedians who are also actors, emcees, musicians, or YouTube personalities, whereas screen writer documents emphasize writers, producers, and directors whose core credit is writing for feature films, shorts, or TV series. comedian often includes live comedy acts, duos, and “alternative comedians” like Comedy Store or Churchill Show performers, whereas screen writer repeatedly focuses on credited screenplay work for named films, Emmy/WGA/BAFTA-recognized writing, and original pilots. comedian’s key product is comedic performance, whereas screen writer’s key product is the written script or teleplay."
+            },
+            "agent, politician, congressman||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, politician, congressman",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, politician, congressman",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "congressman is about U.S. Representatives in the United States House of Representatives, usually described as “member of the United States House of Representatives” or “former U.S. Representative from [state],” whereas member of parliament is about MPs and similar members of the British, Canadian, Australian, or Northern Ireland parliaments. congressman documents center on U.S. states and congressional districts, while member of parliament documents usually name ridings, divisions, constituencies, or electoral districts. congressman commonly uses U.S. party labels such as Republican, Democratic, or Federalist, whereas member of parliament more often mentions Labour, Liberal, Conservative, Progressive, CCF, SDLP, or Labor. congressman entries focus on federal House service and sometimes explicitly exclude state legislators, whereas member of parliament entries describe parliamentary terms in Westminster-style legislatures rather than the U.S. House."
+            },
+            "event, societal event, convention||agent, person, model": {
+                "layer": 2,
+                "gt": "event, societal event, convention",
+                "pred": "agent, person, model",
+                "class_a": "event, societal event, convention",
+                "class_b": "agent, person, model",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "convention is about recurring public events like Worldcon, comic markets, E3, Glastonbury, film festivals, and youth festivals held at convention centers, hotels, or named venues, whereas model is about individual women whose documents identify them as fashion models, supermodels, beauty queens, or pageant titleholders. convention entries usually name organizers, chairmen, guests of honor, headliners, exhibitors, attendance, and event dates, whereas model entries usually name a person’s modeling credits, Miss titles, runway work, campaigns, or pageant placements. convention centers on conventions, festivals, expos, screenings, and themed activities tied to fandom, genre media, or student culture, whereas model centers on careers in modeling and beauty pageants such as Miss Turkey, Miss Norway Universe, Victoria’s Secret Angel, or Sports Illustrated Swimsuit. convention documents describe places and schedules for a specific event edition, whereas model documents describe biographical profiles of a person and her professional roles."
+            },
+            "agent, person, engineer||agent, person, architect": {
+                "layer": 2,
+                "gt": "agent, person, engineer",
+                "pred": "agent, person, architect",
+                "class_a": "agent, person, engineer",
+                "class_b": "agent, person, architect",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "engineer centers on professional engineers and technical designers—locomotive, electrical, civil, aircraft, naval, suspension, or spaceflight support figures—whose documents emphasize design bureaux, consultancies, patents, and mechanical systems, whereas architect centers on architects identified by office partnerships, schools, and building projects. engineer documents usually describe transport and engineering specialties such as railways, ship construction, aircraft design, launch pads, and engineering firms, whereas architect documents describe buildings like post offices, courthouses, churches, campuses, and houses, often with NRHP-listed works. engineer includes inventors and engineering managers only when their main identity is a specific engineering discipline, whereas architect excludes engineers, planners, and educators unless they are chiefly architects. engineer products are machines, vessels, structures, and technical systems, whereas architect products are architectural works and civic or residential designs."
+            },
+            "event, societal event, convention||event, societal event, film festival": {
+                "layer": 2,
+                "gt": "event, societal event, convention",
+                "pred": "event, societal event, film festival",
+                "class_a": "event, societal event, convention",
+                "class_b": "event, societal event, film festival",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "convention is usually a fan, youth, or genre convention/festival built around attendees, guests of honor, chairmen, exhibitors, contests, screenings, and themed activities at convention centers or named hotels, whereas film festival is a film festival centered on curated film screenings and awards such as feature films, shorts, documentaries, animation, retrospectives, and prizes. convention often covers science-fiction, comics, gaming, pop culture, or student cultural spectacle, while film festival is explicitly devoted to cinema and film production, including national, international, and niche film programs. convention documents emphasize conventions like Worldcon, comic markets, E3, and youth fests with heads, toastmasters, and memberships, whereas film festival documents emphasize festival schedules, screening venues, closing-night awards, and film-selection curation. convention may include screenings or performances as part of a broader fandom event, whereas film festival treats screenings as the core program and the awards as part of the festival itself."
+            },
+            "event, societal event, convention||event, race, cycling race": {
+                "layer": 2,
+                "gt": "event, societal event, convention",
+                "pred": "event, race, cycling race",
+                "class_a": "event, societal event, convention",
+                "class_b": "event, race, cycling race",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "convention is about recurring fan, youth, arts, science-fiction, comic, and film conventions or festivals held at named convention centers, hotels, or campuses with guests of honor, chairmen, headliners, exhibitors, screenings, contests, and themed activities, whereas cycling race is about road bicycle races and time trials held on road circuits or between towns. convention documents center on conventions, festivals, and cultural spectacles such as Worldcon, comic markets, youth festivals, and genre film festivals, whereas cycling race documents center on one-day classics, team time trials, stage races, and chrono events like the Duo Normand and Chrono des Nations. convention commonly features attendees, memberships, guests of honor, toastmasters, and media or fandom programming, whereas cycling race commonly features elite/professional riders, kilometers, UCI Europe Tour categories, and against-the-clock racing formats. convention is tied to pop culture, science fiction, dōjinshi, gaming, or performing arts, whereas cycling race is tied to competitive road cycling in France, Italy, Spain, Portugal, and nearby European regions."
+            },
+            "agent, winter sport player, curler||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, winter sport player, curler",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, winter sport player, curler",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "curler is made up of curlers and curling figures—players, skips, thirds, leads, and teammates tied to the Brier, Scotties Tournament of Hearts, World Championships, Pacific Championships, and Winter Olympics—whereas member of parliament is made up of MPs and other parliamentary politicians identified by ridings, constituencies, election years, and party labels. curler documents focus on rink roles, championship titles, and team lineups, whereas member of parliament documents focus on House of Commons or Westminster service, election victories and defeats, and legislative terms. curler often names athletes by birthplace and curling team position, whereas member of parliament identifies office-holders by riding/division and party such as Labour, Liberal, Conservative, or SDLP. curler includes Canadian, Chinese, and Canadian-American curling competitors, whereas member of parliament includes Canadian, British, Irish-Northern Irish, and Australian parliamentarians."
+            },
+            "agent, artist, fashion designer||agent, athlete, skier": {
+                "layer": 2,
+                "gt": "agent, artist, fashion designer",
+                "pred": "agent, athlete, skier",
+                "class_a": "agent, artist, fashion designer",
+                "class_b": "agent, athlete, skier",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "fashion designer is made up of fashion designers, couturiers, and lingerie/couture-house creators who launch eponymous brands and dress clients like Audrey Hepburn, Jacqueline Kennedy, film stars, or royalty, whereas skier is made up of competitive winter-sports athletes such as alpine skiers, ski jumpers, biathletes, and cross-country skiers. fashion designer documents focus on houses, wardrobes, couture houses, and fashion capitals like Paris, London, and New York, whereas skier documents focus on ski disciplines, World Cup seasons, Winter Olympics, and FIS Nordic World Ski Championships. fashion designer people are identified by labels like “fashion designer,” “couturier,” or “lingerie designer,” whereas skier people are identified by event specialties like slalom, giant hill, normal hill, ski-flying, or 4 x 10 km. fashion designer may include former models or businesswomen only when their main identity is design, whereas skier excludes non-ski athletes and is centered on recorded competition results, podiums, medals, and records."
+            },
+            "agent, person, engineer||agent, person, judge": {
+                "layer": 2,
+                "gt": "agent, person, engineer",
+                "pred": "agent, person, judge",
+                "class_a": "agent, person, engineer",
+                "class_b": "agent, person, judge",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "engineer is made up of engineering biographies—locomotive engineer, aircraft designer, naval architect, civil engineer, electrical engineer, suspension designer, and spaceflight engineer—whereas judge is made up of judicial biographies centered on federal judge, Supreme Court justice, Court of Appeals judge, and chief justice titles. engineer documents emphasize technical design and construction work such as railways, ship design, aviation design bureaus, consultancy firms, and launch-pad/spacecraft operations, whereas judge documents emphasize court service, nominations, confirmation by the Senate, commissions, senior status, and retirement from the bench. engineer people are described by engineering specialties and inventive projects, whereas judge people are described by legal credentials and courtroom offices, often after practice as attorneys or political service. engineer excludes pure law or mining backgrounds, whereas judge excludes engineers and instead foregrounds judges and jurists serving on high courts and federal courts."
+            },
+            "agent, politician, governor||agent, politician, mayor": {
+                "layer": 2,
+                "gt": "agent, politician, governor",
+                "pred": "agent, politician, mayor",
+                "class_a": "agent, politician, governor",
+                "class_b": "agent, politician, mayor",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "governor centers on state, provincial, territorial, or colonial executive governors—titles like “Governor,” “Executive Governor,” or “military Governor” with a specific jurisdiction and term dates—whereas mayor centers on municipal mayors and city-level executives such as “mayor,” “city council,” or “city commission” officials. governor documents usually describe governors of states like Mississippi, Coahuila, Sonora, Yobe, Gongola, or Hong Kong, whereas mayor documents describe mayors of cities, communes, or towns such as Victoria, Cupertino, Mayagüez, Pichilemu, and Cosenza. governor often includes national- or regional-level political officeholders who may also be military officers or colonial administrators, whereas mayor more often includes local politicians, aldermen, council members, or deputy representatives tied to municipal government. governor is distinguished by explicit governorship of a broader jurisdiction, whereas mayor is distinguished by mayoral office within a city or commune."
+            },
+            "agent, politician, governor||agent, person, office holder": {
+                "layer": 2,
+                "gt": "agent, politician, governor",
+                "pred": "agent, person, office holder",
+                "class_a": "agent, politician, governor",
+                "class_b": "agent, person, office holder",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "governor centers on explicit executive governorships—“Governor,” “Executive Governor,” “military Governor,” or “Governor of Hong Kong”—with a named state, province, territory, and term dates, whereas office holder centers on broader political officeholders such as legislators, senators, prime ministers, commissioners, vice governors, and party figures. governor documents usually identify someone by the governorship office itself and the jurisdiction served, whereas office holder documents more often trace a wider career path through legislative seats, cabinet posts, or party roles. governor commonly includes state or provincial governors from the U.S., Mexico, Nigeria, Iran, or Hong Kong, whereas office holder includes national or subnational politicians like members of parliament, U.S. senators, Canadian MLAs, or EU/British officeholders. governor is about the specific act of governing a state or province, whereas office holder is about political biographies more generally, even when the person later holds high office."
+            },
+            "agent, politician, governor||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, politician, governor",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, politician, governor",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "governor centers on explicit executive governorships—“Governor,” “Executive Governor,” or “military Governor” of a state, province, or territory in places like Mississippi, Coahuila, Sonora, Hong Kong, or Nigerian states—whereas member of parliament centers on legislative MPs in the House of Commons, House of Representatives, or Westminster-style parliaments elected from a riding/division/constituency. governor documents emphasize the office held, the jurisdiction, and term dates of governorship, whereas member of parliament documents emphasize party label, election victories or defeats, and parliamentary service across successive terms. governor often includes military officers, colonial administrators, governors, and state executives, whereas member of parliament mainly includes party politicians such as Labour, Liberal, Conservative, Progressive, SDLP, or Labor members. governor excludes mere councilors, senators, and other non-governing politicians, whereas member of parliament often includes exactly those members when they are MPs and may note prior or later local roles only as background."
+            },
+            "agent, sports team, cricket team||place, sport facility, cricket ground": {
+                "layer": 2,
+                "gt": "agent, sports team, cricket team",
+                "pred": "place, sport facility, cricket ground",
+                "class_a": "agent, sports team, cricket team",
+                "class_b": "place, sport facility, cricket ground",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "cricket team is about cricket clubs and representative teams—county, state, city, province, or franchise sides like Surrey, Mumbai, or Mashonaland Eagles—that compete in official domestic structures such as first-class, List A, and Twenty20 cricket, whereas cricket ground is about the cricket ground itself, such as Knowle Cricket Club Ground, Ealing Cricket Club Ground, or the Municipal Ground. cricket team entries usually name a team, its home venue, and its competition record, while cricket ground entries are defined by the venue name, location, and match history, including first recorded matches and lists of first-class, Second XI, Minor Counties, or Women’s ODI games. cricket team can mention a home ground or out ground, but the focus remains the side and its status in domestic cricket; cricket ground can mention the home club, but the focus remains the pitch, stadium, or playing field as a physical site. cricket team excludes youth, university, and women’s teams unless they are senior domestic representative sides, whereas cricket ground routinely includes grounds used by county second elevens, university sides, touring teams, and occasional special fixtures."
+            },
+            "agent, athlete, gaelic games player||agent, sports manager, soccer manager": {
+                "layer": 2,
+                "gt": "agent, athlete, gaelic games player",
+                "pred": "agent, sports manager, soccer manager",
+                "class_a": "agent, athlete, gaelic games player",
+                "class_b": "agent, sports manager, soccer manager",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "gaelic games player is Irish Gaelic football, with players and managers tied to county senior inter-county teams and club football, whereas soccer manager is association football/soccer with managers, coaches, and former players at club, national, or academy level. gaelic games player documents repeatedly mention Gaelic football terms like All-Ireland, Munster, Leinster, National League, O’Byrne Cup, Under-21, and county championships, whereas soccer manager documents use soccer terms like FA Cup, Premier League, World Cup, UEFA competitions, and U-19/U-20 coaching. gaelic games player people are often forwards, defenders, or club/county football figures for places like Kerry, Derry, Offaly, Laois, and Meath, whereas soccer manager people are football managers or former players for clubs and national sides in England, Europe, or elsewhere. gaelic games player excludes hurling and camogie unless mentioned as a separate dual-code detail, whereas soccer manager excludes non-association sports and centers on football coaching or playing careers."
+            },
+            "species, flowering plant, grape||species, flowering plant, cultivated variety": {
+                "layer": 2,
+                "gt": "species, flowering plant, grape",
+                "pred": "species, flowering plant, cultivated variety",
+                "class_a": "species, flowering plant, grape",
+                "class_b": "species, flowering plant, cultivated variety",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "grape is about named grape varieties and breeding crosses for viticulture—such as Rieslaner, Bacchus, Colombard, Arinto, and Siegerrebe—where the documents stress wine use, ripening, acidity, yield, blends, and regions like Franconia, Alsace, Austria, and California, whereas cultivated variety is about botanical cultivars and selections of ornamental or edible plants, such as roses, elms, bromeliads, Nepenthes, and chili peppers, where the documents emphasize cultivar epithets in quotes, nursery or breeder origin, synonymy, and horticultural naming. grape entries are usually described as wine grapes planted in specific vineyards or regions and often note parentage like Silvaner × Riesling or Madeleine Angevine × Gewürztraminer, whereas cultivated variety entries are presented as named cultivars of a genus or species, like Ulmus glabra 'Fastigiata' or Neoregelia 'Celestial', with a formal cultivar name rather than a grape-variety profile. grape commonly mentions blending, varietal wine, botrytis, and high or low acidity, whereas cultivated variety commonly mentions hybrid cultivar status, trade names, and code issues under the International Code of Nomenclature for Cultivated Plants."
+            },
+            "place, building, historic building||agent, organisation, public transit system": {
+                "layer": 2,
+                "gt": "place, building, historic building",
+                "pred": "agent, organisation, public transit system",
+                "class_a": "place, building, historic building",
+                "class_b": "agent, organisation, public transit system",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "historic building is about named Christian worship places and parish institutions—cathedrals, basilicas, churches, chapels, and congregations tied to dioceses, parishes, saints, denominations, and local communities—whereas public transit system is about transportation lines such as narrow-gauge railroads, tramways, and metro systems. historic building entries usually give church names, founders, consecration dates, architects, seating, and immigrant or ethnic parish ties, whereas public transit system entries focus on track gauge, route endpoints, service dates, rolling stock, and rail operators. historic building documents describe buildings and congregations in specific towns or cities, whereas public transit system documents describe moving systems linking places like mines, ghost towns, neighborhoods, or intercity corridors. historic building includes terms like parish, cathedral, basilica, diocese, and chapel, whereas public transit system includes terms like railroad, tramway, line, routes, and gauge."
+            },
+            "agent, athlete, jockey||agent, person, horse trainer": {
+                "layer": 2,
+                "gt": "agent, athlete, jockey",
+                "pred": "agent, person, horse trainer",
+                "class_a": "agent, athlete, jockey",
+                "class_b": "agent, person, horse trainer",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "jockey is centered on jockeys and flat-racing riders—people described as “jockey,” “retired jockey,” “Hall of Fame jockey,” or “retainer” who won races like the Kentucky Derby, Belmont Stakes, Preakness Stakes, Oaks, and Breeders’ Cup from the saddle—whereas horse trainer is centered on trainers and other horsemen whose careers are built around “training duties,” “conditioned horses,” or “owner, breeder and trainer” roles. jockey documents emphasize riding titles, career race totals, and jockey-school or apprentice beginnings, whereas horse trainer documents emphasize stables, barns, and conditioning horses for owners such as King Ranch, Claiborne Farm, or Godolphin. jockey may mention later agent or trainer roles only as exceptions after a riding career, whereas horse trainer primarily profiles people whose main identity is trainer, even if they once started as a jockey. jockey includes the rider of a specific winning horse in classic races, whereas horse trainer highlights the person who prepared, trained, or housed those horses rather than rode them."
+            },
+            "agent, sports league, ice hockey league||event, tournament, soccer tournament": {
+                "layer": 2,
+                "gt": "agent, sports league, ice hockey league",
+                "pred": "event, tournament, soccer tournament",
+                "class_a": "agent, sports league, ice hockey league",
+                "class_b": "event, tournament, soccer tournament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "ice hockey league is centered on ice hockey leagues and domestic competition structures such as the ECHL, Belgian Hockey League, Svenska Serien, or national cups and higher leagues, whereas soccer tournament is centered on football/soccer tournaments and cups like the UEFA Futsal Cup, Albanian Cup, or Africa Women Cup of Nations. ice hockey league documents usually describe league levels, federation organization, affiliations, seasons, or promotion/tier status, whereas soccer tournament documents usually describe recurring tournament editions, finals, qualifiers, group stages, knockout rounds, and defending champions. ice hockey league commonly identifies a league body or national ice hockey federation as the organizer and frames the competition as a standing competition system, whereas soccer tournament often names host countries, participating clubs or national teams, and qualification to larger football events. ice hockey league includes both regular-season leagues and national hockey cups, whereas soccer tournament is overwhelmingly football competitions with explicit cup or tournament formats rather than hockey leagues."
+            },
+            "agent, person, journalist||agent, writer, screen writer": {
+                "layer": 2,
+                "gt": "agent, person, journalist",
+                "pred": "agent, writer, screen writer",
+                "class_a": "agent, person, journalist",
+                "class_b": "agent, writer, screen writer",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "journalist is made up of journalists, correspondents, presenters, and columnists writing or broadcasting news and features for outlets like ITV Granada, Sky News, BBC News, ABC News, Bloomberg, Army Times, and The Wall Street Journal, whereas screen writer is made up of screenwriters and TV/film writers credited for screenplays, pilots, and comedy scripts. journalist documents focus on reporting beats and media roles such as regional news, entertainment, sports, international, and investigative coverage, whereas screen writer documents focus on written works like films, television episodes, original pilots, sketches, and adaptations. journalist people are identified by newsroom and broadcast titles such as presenter, correspondent, editor, and reporter, whereas screen writer people are identified by writing credits such as screenwriter, television writer, playwright, and comedy writer. journalist output is journalistic coverage published or aired by news organizations, whereas screen writer output is scripted entertainment for film, TV, stage, or comedy shows."
+            },
+            "agent, person, journalist||agent, writer, poet": {
+                "layer": 2,
+                "gt": "agent, person, journalist",
+                "pred": "agent, writer, poet",
+                "class_a": "agent, person, journalist",
+                "class_b": "agent, writer, poet",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "journalist is made up of journalists, correspondents, presenters, editors, and columnists working for news outlets like ITV Granada, Sky News, BBC News, ABC News, Bloomberg, Army Times, and The Wall Street Journal, whereas poet is made up of poets, storytellers, bardic-name holders, and verse writers. journalist documents emphasize broadcast and newspaper roles such as news presenting, reporting, editing, and correspondent work, whereas poet documents emphasize poems, sonnets, strict metres, and collections of verses. journalist figures are identified by newsroom beats like regional news, entertainment, sports, international, or investigative features, whereas poet figures are identified by literary labels such as English poet, Welsh-language poet, Cornish poet, or the Uranian school. journalist entries are tied to media organizations and platforms like television channels, newspapers, and news services, whereas poet entries are tied to literary circles, awards, magazines, and cultural bodies like Friendly Street Poets and Gorseth Kernow."
+            },
+            "place, body of water, lake||place, infrastructure, dam": {
+                "layer": 2,
+                "gt": "place, body of water, lake",
+                "pred": "place, infrastructure, dam",
+                "class_a": "place, body of water, lake",
+                "class_b": "place, infrastructure, dam",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "lake is a body of water itself—a lake, lagoon, pond, reservoir, or wetland named as a geographic feature—where the documents emphasize location, elevation, shoreline, inflow/outflow, islands, ecology, or nearby settlements, whereas dam is a dam or hydro power project built on a river. lake commonly describes natural or artificial water bodies like “lake,” “lagoon,” “pond,” “reservoir,” or “lake complex,” while dam centers on structures such as “gravity dam,” “earthfill dam,” “masonry gravity dam,” or “hydro power plant,” often with construction details. lake entries may mention drainage basin, sacred status, flood-prone wetlands, or recreational use, whereas dam entries repeatedly give installed MW capacity, spillways, reservoir storage, irrigation area, flood control, and downstream water supply. lake is identified by the water feature’s own name and geography, whereas dam is identified by a building that impounds or regulates water on named rivers."
+            },
+            "agent, politician, mayor||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, politician, mayor",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, politician, mayor",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mayor is centered on municipal officeholders such as mayors, aldermen, city commissioners, and municipal council members in specific cities or communes, whereas member of parliament is centered on parliamentarians elected to the House of Commons, House of Representatives, or Westminster-style constituencies. mayor documents usually name local executive roles and city-level jurisdictions like “Mayor of Cupertino,” “Mayor of Cosenza,” or “city council,” whereas member of parliament documents emphasize ridings, divisions, electoral districts, and parliamentary terms. mayor often includes local government service in one town or commune and sometimes paired civic roles, whereas member of parliament usually pairs officeholding with party labels such as Labour, Liberal, Conservative, SDLP, or Progressive. mayor figures may also have later or prior municipal posts, but member of parliament figures are defined by national or federal legislative seats and election results rather than local municipal leadership."
+            },
+            "place, tower, lighthouse||place, celestial body, planet": {
+                "layer": 2,
+                "gt": "place, tower, lighthouse",
+                "pred": "place, celestial body, planet",
+                "class_a": "place, tower, lighthouse",
+                "class_b": "place, celestial body, planet",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "lighthouse is made up of coastal lighthouse and light-station structures—“Light,” “Lighthouse,” or “fyr” sites on ledges, heads, moles, harbors, islands, and offshore rocks—whereas planet is made up of numbered or named minor planets such as Mercury-crossing asteroids, main-belt asteroids, and Neptune trojans orbiting the Sun. lighthouse documents describe towers, lanterns, Fresnel lenses, flashes, ranges, and active or historic aids to navigation, whereas planet documents describe orbital class, semi-major axis, perihelion, albedo, diameter, rotation period, and discovery. lighthouse locations are tied to places like Minots Ledge, South Foreland, Douglas Head, Gibraltar Harbour, and Owls Head Harbor, whereas planet objects are tied to catalog designations like 2002 AJ129, 19 Fortuna, 15 Eunomia, and 349 Dembowska. lighthouse can be deactivated, replaced, or preserved as heritage sites, whereas planet entries remain astronomical bodies classified by family and type, not buildings or navigational landmarks."
+            },
+            "agent, politician, mayor||agent, politician, office holder": {
+                "layer": 2,
+                "gt": "agent, politician, mayor",
+                "pred": "agent, politician, office holder",
+                "class_a": "agent, politician, mayor",
+                "class_b": "agent, politician, office holder",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mayor centers on municipal officeholders—mayors, city commissioners, aldermen, and council members tied to specific cities, communes, or towns—whereas office holder centers on broader political figures holding provincial, national, or supranational posts such as MLAs, prime ministers, senators, MPs, commissioners, and vice governors. mayor documents usually specify a city or commune and a local term of office, whereas office holder documents emphasize legislature seats, ministries, party leadership, or other higher-level government roles. mayor often includes equivalent municipal executives and local council service in the same biography, whereas office holder focuses on career progression through regional or national institutions. mayor may mention a mayoral title even when paired with another local office, whereas office holder is not defined by municipal government and more often involves national parliament, cabinet, or European Union positions."
+            },
+            "work, comic, manga||work, cartoon, anime": {
+                "layer": 2,
+                "gt": "work, comic, manga",
+                "pred": "work, cartoon, anime",
+                "class_a": "work, comic, manga",
+                "class_b": "work, cartoon, anime",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "manga is mainly Japanese manga series serialized in magazines like Weekly Shōnen Jump, Shōnen Ace, or Hana to Yume and later collected in tankōbon volumes, whereas anime is mainly Japanese anime television series and animated works broadcast on TV, released as OVAs, movies, or promotional shorts. manga documents usually identify authors, manga magazines, publishers, chapter counts, and volume totals, whereas anime documents emphasize studios, episode counts, airing channels, and franchise entries such as Digimon, Gundam Evolve, or GoShogun. manga often includes manga genres and story formats like shōnen sports, shōjo romance comedy, historical fantasy, battle royale, or shenmo-inspired adventure, whereas anime centers on animated franchise titles, mecha/super robot series, magical girl anime, and visual-novel-to-anime adaptations. manga may mention anime only as an adaptation of the manga, whereas anime treats the anime series itself as the primary work, sometimes alongside related OVAs, films, and TV specials."
+            },
+            "agent, politician, mayor||agent, person, judge": {
+                "layer": 2,
+                "gt": "agent, politician, mayor",
+                "pred": "agent, person, judge",
+                "class_a": "agent, politician, mayor",
+                "class_b": "agent, person, judge",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mayor is centered on municipal executive officeholders—mayors of cities, communes, or towns, often alongside alderman, city commissioner, or council member roles—whereas judge centers on judges and jurists serving on high courts or federal courts. mayor documents usually identify local government posts like mayor of Cupertino, Mayor of Mayagüez, or city commission service, whereas judge documents foreground appointments, nominations, confirmations, commissions, and court titles such as United States District Judge, Court of Appeals judge, or Chief Justice. mayor commonly includes short terms in a specific municipality and local political affiliation or civic office, whereas judge emphasizes legal careers, law degrees, private practice, and elevation from lower courts to appellate or supreme benches. mayor may mention national or provincial politics only as background, whereas judge treats judicial authority as the main subject and excludes ordinary politicians unless their judge or jurist office is the focus."
+            },
+            "agent, scientist, medician||agent, person, engineer": {
+                "layer": 2,
+                "gt": "agent, scientist, medician",
+                "pred": "agent, person, engineer",
+                "class_a": "agent, scientist, medician",
+                "class_b": "agent, person, engineer",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "medician centers on physicians and medical professionals—public health directors, psychiatrists, neurologists, surgeons, ophthalmologists, and rehabilitation researchers—whereas engineer centers on engineers and technical designers, especially locomotive, civil, electrical, aircraft, naval, and spaceflight engineers. medician documents emphasize clinical and research contributions such as anthrax response, stroke recovery, Alzheimer’s scales, glaucoma drugs, transplants, and sanitation, whereas engineer documents emphasize machines and built systems such as locomotives, cipher machines, aircraft design bureaux, suspension design, spacecraft close-out crews, and ship design. medician often includes hospital, health department, university medical school, and clinic leadership, whereas engineer often includes railway superintendence, engineering consultancy firms, aircraft companies, and naval or transport institutions. medician people are identified by medical specialties and patient-facing or public-health roles, whereas engineer people are identified by engineering specialties and design or manufacturing roles."
+            },
+            "event, societal event, military conflict||agent, organisation, political party": {
+                "layer": 2,
+                "gt": "event, societal event, military conflict",
+                "pred": "agent, organisation, political party",
+                "class_a": "event, societal event, military conflict",
+                "class_b": "agent, organisation, political party",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "military conflict is about discrete military engagements—battles, sieges, raids, clashes, offensives, and surrenders such as Appomattox Court House, Fallujah, Nitzanim, or Erbach—where commanders, troop movements, casualties, captures, and battlefield outcomes are central, whereas political party is about regionalist or separatist political parties and movements like Flemish, Breton, Canary Islands, Czech, Croatian, or Tamil Eelam organizations. military conflict documents typically name a specific place and date/year and describe who attacked, defended, retreated, or surrendered, whereas political party documents identify party names, ideologies, memberships, and aims such as autonomy, independence, nationalism, or anti-immigration. military conflict focuses on war or insurgency operations involving armies, militias, or security forces, whereas political party focuses on civilian political actors operating through elections, coalitions, statutes, and party leadership. military conflict records the event itself, whereas political party records an organization’s political identity and territorial program."
+            },
+            "event, sports event, mixed martial arts event||event, sports event, wrestling event": {
+                "layer": 2,
+                "gt": "event, sports event, mixed martial arts event",
+                "pred": "event, sports event, wrestling event",
+                "class_a": "event, sports event, mixed martial arts event",
+                "class_b": "event, sports event, wrestling event",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mixed martial arts event consists of combat-sports event records for specific kickboxing, MMA, shoot boxing, or bodybuilding cards, whereas wrestling event consists of Mexican professional wrestling supercards and tournaments from promotions like CMLL, AAA, and IWRG. mixed martial arts event documents usually emphasize promoters, venues, dates, fight cards, tournament brackets, finalists, champions, attendance, and broadcast details, whereas wrestling event documents emphasize Lucha Libre rules, trios matches, and named wrestling shows like Rey de Reyes, Juicio Final, and Verano de Escándalo. mixed martial arts event commonly features bouts under rules such as K-1 Rules, Shoot Boxing Rules, or MMA pay-per-view formats, whereas wrestling event centers on Lucha de Apuestas stipulations such as mask-vs-mask, hair-vs-hair, and steel cage elimination matches. mixed martial arts event events are tied to organizations like UFC, Pride, Strikeforce, W.A.K.O., and IFBB, whereas wrestling event events are tied to Mexican promotions and are often held in Arena México or Arena Naucalpan."
+            },
+            "agent, politician, member of parliament||agent, politician, senator": {
+                "layer": 2,
+                "gt": "agent, politician, member of parliament",
+                "pred": "agent, politician, senator",
+                "class_a": "agent, politician, member of parliament",
+                "class_b": "agent, politician, senator",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "member of parliament is centered on Westminster, Canadian, Australian, or Northern Ireland parliamentary MPs elected for ridings/divisions/constituencies and identified by party labels like Labour, Liberal, Conservative, Progressive, CCF, SDLP, or Labor, whereas senator is centered on United States Senators, including brief appointees or full-term members, often marked by state senate service and appointment or special-election language. member of parliament documents repeatedly describe House of Commons or House of Representatives seats, election years, and terms in Parliament, whereas senator documents repeatedly describe service “as a United States Senator,” Senate vacancies, and retention or special-election contests. member of parliament often includes MPs who later move to the House of Lords or have earlier local or party roles, whereas senator includes senators whose records are tied to gubernatorial appointments, Senate committee leadership, or prior governor/state assembly careers. member of parliament excludes senators and municipal-only figures, whereas senator excludes ordinary state politicians unless they actually served in the U.S. Senate."
+            },
+            "agent, politician, member of parliament||agent, person, business person": {
+                "layer": 2,
+                "gt": "agent, politician, member of parliament",
+                "pred": "agent, person, business person",
+                "class_a": "agent, politician, member of parliament",
+                "class_b": "agent, person, business person",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "member of parliament is about elected parliamentary politicians—MPs in Westminster, the Canadian House of Commons, or the Australian House of Representatives—where the documents stress ridings/divisions, general elections, party labels, and parliamentary terms, whereas business person is about American businesspeople and entrepreneurs whose documents center on companies, boards, CEOs, chairmen, founders, and acquisitions. member of parliament entries usually name a political party such as Labour, Liberal, Conservative, Progressive, SDLP, or Labor and trace a career through contested seats and re-elections, whereas business person entries emphasize business titles like president, CEO, chairman, founder, and board member. member of parliament often includes service in a specific constituency and eventual defeat, retirement, or move to another parliament-related office, whereas business person focuses on leadership within firms like Rohm and Haas, Intel, International Paper, Sytel, or venture-backed startups. member of parliament may mention other public roles, but only as background to a legislative career, whereas business person may mention philanthropy or accounting only when tied to a commercial career rather than elected office."
+            },
+            "event, societal event, music festival||agent, organisation, political party": {
+                "layer": 2,
+                "gt": "event, societal event, music festival",
+                "pred": "agent, organisation, political party",
+                "class_a": "event, societal event, music festival",
+                "class_b": "agent, organisation, political party",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "music festival is made up of annual or biannual music festivals, concert series, and song contests held at fixed cities, venues, or weekend dates, whereas political party is made up of small regionalist or separatist political parties and nationalist movements tied to territories like Brittany, Catalonia, the Canaries, San Marino, or French Guiana. music festival documents focus on performances, stages, bands, acts, concerts, and broadcasters’ entries, whereas political party documents focus on parties, coalitions, memberships, seats, elections, and autonomy or independence platforms. music festival names events such as a rock, folk, doom metal, pop, or contemporary classical festival, whereas political party names political organizations such as a socialist, populist, right-wing, or nationalist party. music festival is organized around recurring music programming and contest participation, whereas political party is organized around territorial identity, local sovereignty, and anti-immigration or separatist politics."
+            },
+            "place, natural place, mountain||place, natural place, volcano": {
+                "layer": 2,
+                "gt": "place, natural place, mountain",
+                "pred": "place, natural place, volcano",
+                "class_a": "place, natural place, mountain",
+                "class_b": "place, natural place, volcano",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mountain is mostly place articles for named nonvolcanic mountains, ridges, promontories, and huts in upland terrain, whereas volcano centers on volcanoes and volcanic mountains defined by stratovolcanoes, domes, lava flows, craters, fumaroles, and eruption history. mountain entries commonly give Quechua/Aymara or other local names, alternate spellings, elevations, and administrative placement by region, province, and district, whereas volcano entries emphasize volcanic setting, border or island location, and neighboring peaks or volcanic complexes. mountain often describes mountain geography such as ridges, cols, nearby summits, or hiking context, whereas volcano repeatedly uses volcanic morphology terms like summit craters, lava domes, lava fields, and hot springs. mountain excludes coastal headlands and monasteries and includes nonvolcanic huts and peaks, whereas volcano includes active or recently active volcanic features with Holocene or historic activity."
+            },
+            "place, natural place, mountain range||place, body of water, lake": {
+                "layer": 2,
+                "gt": "place, natural place, mountain range",
+                "pred": "place, body of water, lake",
+                "class_a": "place, natural place, mountain range",
+                "class_b": "place, body of water, lake",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mountain range entries are mountain ranges or seamount chains—linear upland or undersea landforms described by orientation, length, highest peak, passes, valleys, adjacent ranges, and whether they are in places like Greenland, California, Colorado, or Hawaii—whereas lake entries are lakes, lagoons, ponds, reservoirs, and similar water bodies described by shoreline, depth, elevation, inflow/outflow, islands, wetlands, or drainage basins. mountain range documents usually name geographic ridges or chains with clear bordering landforms and sometimes subranges or sections, whereas lake documents center on a water surface or basin such as a lagoon, lake, pond, or impoundment. mountain range is about the mountain feature itself as a terrain unit, whereas lake is about the body of water and its hydrology or shoreline context. mountain range may mention roads, valleys, climate, or geology crossing or shaping the range, while lake more often mentions surrounding settlements, ecology, or whether the lake is natural, sacred, or artificially impounded."
+            },
+            "place, natural place, mountain pass||place, route of transportation, road": {
+                "layer": 2,
+                "gt": "place, natural place, mountain pass",
+                "pred": "place, route of transportation, road",
+                "class_a": "place, natural place, mountain pass",
+                "class_b": "place, route of transportation, road",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mountain pass is a named mountain pass or gap through a range—often on a border, divide, or watershed and described with elevation, nearby valleys/towns, tunnels, seasonal access, or a highway crossing—whereas road is a numbered, signed roadway such as I-405, SR 220, ND 5, or A 61 that is itself a transport corridor with termini, length, and junctions. mountain pass documents focus on the crossing point over mountains and what passes through it, whereas road documents focus on the road’s route, designation, and endpoints across cities, counties, or regions. mountain pass may mention roads, railways, or highways using the pass, whereas road is the roadway entity being described, not the pass it goes over. mountain pass commonly ties to alpine or border geography like the Alps, Andes, Rockies, or Carpathians, whereas road centers on mapped transportation networks and route numbers."
+            },
+            "place, building, museum||place, station, railway station": {
+                "layer": 2,
+                "gt": "place, building, museum",
+                "pred": "place, station, railway station",
+                "class_a": "place, building, museum",
+                "class_b": "place, station, railway station",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "museum is mostly museums, heritage centers, and historical/archaeological collections—often in depots, palaces, old hangars, or ruins—where the content is artifacts, archives, sculptures, shipwreck finds, firearms, and local history, whereas railway station is a set of railway and subway stations serving named lines and routes. museum documents describe exhibits, collections, museums, and preservation of place-based history, whereas railway station documents describe operational stops, junctions, halts, transfer stations, and service operators. museum is identified by terms like “museum,” “heritage center,” “history museum,” “natural history,” and “archives,” whereas railway station is identified by repeated “station” naming and rail-line context such as “Gyeongui Line,” “Bundang Line,” or “railway station.” museum often sits in a historic building that is itself part of the heritage, whereas railway station is a transport node whose main role is passenger service rather than exhibition."
+            },
+            "event, societal event, music festival||agent, broadcaster, radio station": {
+                "layer": 2,
+                "gt": "event, societal event, music festival",
+                "pred": "agent, broadcaster, radio station",
+                "class_a": "event, societal event, music festival",
+                "class_b": "agent, broadcaster, radio station",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "music festival is made up of annual or biannual music festivals, concert series, and song contests tied to a specific city, venue, or weekend, whereas radio station is made up of radio stations, radio services, and syndicated radio programmes identified by call letters, FM/AM frequencies, licensed cities, and simulcasts. music festival documents focus on festivals with stages, acts, bands, concerts, and contest entries, whereas radio station documents focus on broadcasters, formats like Top 40, classic rock, Urban AC, and News Talk Information, and the station’s ownership or coverage area. music festival often names events such as a “music festival,” “folk festival,” or “song contest,” whereas radio station names operating stations such as RSG, KHNC, KNEK-FM, or WYFM and their programming lineup. music festival is about live performance gatherings and recurring events, whereas radio station is about ongoing radio transmission services and scheduled shows."
+            },
+            "agent, person, noble||agent, cleric, christian bishop": {
+                "layer": 2,
+                "gt": "agent, person, noble",
+                "pred": "agent, cleric, christian bishop",
+                "class_a": "agent, person, noble",
+                "class_b": "agent, cleric, christian bishop",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "noble centers on medieval and early-modern nobles, princes, dukes, counts, barons, landgraves, regents, and dynasts identified through birth, marriage, children, inheritance, and rule over named realms, whereas christian bishop centers on Roman Catholic bishops and prelates identified by episcopal office such as bishop, archbishop, auxiliary bishop, and titular bishop. noble documents usually foreground royal houses, dynasties, succession, and territorial lordship, whereas christian bishop documents foreground ordination, priesthood, diocesan posts, and church hierarchy. noble often includes courtiers, noble families, and ruling chieftains tied to aristocratic titles, whereas christian bishop includes clerics like bishops of Chester, Radom, Manila, or Los Altos Quetzaltenango-Totonicapan. noble is about secular hereditary rank and noble lineage, whereas christian bishop is about ecclesiastical status within the Roman Catholic Church."
+            },
+            "sports season, football league season, national football league season||sports season, sports team season, canadian football team": {
+                "layer": 2,
+                "gt": "sports season, football league season, national football league season",
+                "pred": "sports season, sports team season, canadian football team",
+                "class_a": "sports season, football league season, national football league season",
+                "class_b": "sports season, sports team season, canadian football team",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "national football league season is made up of NFL franchise season summaries that track a specific year’s record, division finish, playoff status, and head coach changes, whereas canadian football team is made up of pro football team entries from non-NFL leagues like the Italian Football League, World Football League, LFL, or X-League. national football league season documents use standard season-language such as “74th season,” “failed to make the playoffs,” “wild card,” and “under head coach,” whereas canadian football team documents emphasize league membership, expansion, relocation, suspension, folding, or ceasing operations. national football league season focuses on NFL postseason outcomes and team stats or milestones, whereas canadian football team often centers on unusual franchise histories, short-lived leagues, and championship games like the World Bowl or Lingerie Bowl. national football league season is about ordinary NFL seasons for established franchises, whereas canadian football team is about teams in alternative gridiron circuits outside the NFL."
+            },
+            "agent, fictional character, mythological figure||agent, person, monarch": {
+                "layer": 2,
+                "gt": "agent, fictional character, mythological figure",
+                "pred": "agent, person, monarch",
+                "class_a": "agent, fictional character, mythological figure",
+                "class_b": "agent, person, monarch",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "mythological figure entries are short mythic notices about figures like sons of Apollo, nymph-born hunters, singers, centaurs, or eponymous founders, whereas monarch entries are ruler biographies centered on kings, shahs, emperors, counts, maharajas, and zaques. mythological figure usually explains ancestry, a name, or one notable deed or fate—such as inventing pipes, dying in battle, or giving a place its name—whereas monarch emphasizes accession, reign dates, succession, and control of a city or realm. mythological figure draws on genealogies, local legends, and etiological stories tied to rites, place names, or family lines, whereas monarch focuses on dynastic politics, tribute, alliances, coups, wars, and territorial rule. mythological figure documents often read like catalog-style myth references with only enough narrative to identify the figure, whereas monarch documents read like individual monarch histories with capitals, thrones, and explicit succession disputes."
+            },
+            "agent, person, office holder||agent, politician, prime minister": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, politician, prime minister",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, politician, prime minister",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "office holder is mainly biographical entries on politicians and officeholders at the provincial, parliamentary, ministerial, or diplomatic level—such as MLAs, senators, Diet members, vice governors, first ladies/congresswomen, and central-bank or cabinet figures—whereas prime minister centers on national heads of government like prime ministers and comparable sovereign executive leaders. office holder often emphasizes constituency, province, ministry, party, career progression, or service in a legislature or cabinet, whereas prime minister emphasizes the country-wide office itself, dates in office, and government leadership. office holder includes figures whose main roles may be legislator, commissioner, governor, banker, or party official, whereas prime minister excludes those unless they are chiefly known for being prime minister or equivalent. office holder documents frequently pair political service with broader biographical details, but prime minister documents consistently foreground executive tenure and national political authority."
+            },
+            "agent, person, office holder||agent, politician, congressman": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, politician, congressman",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, politician, congressman",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "office holder profiles politicians and officeholders across many non-U.S. settings—provincial MLAs, prime ministers, EU commissioners, Diet members, cabinet figures, and first ladies—whereas congressman is narrowly about members of the United States House of Representatives and former U.S. Representatives from specific states and districts. office holder documents often name an office, party, ministry, constituency, or foreign chamber, whereas congressman documents usually use the exact House wording such as “member of the United States House of Representatives” or “former U.S. Representative.” office holder includes broader political biographies with career progression through local boards, cabinets, commissions, or provincial legislatures, whereas congressman centers on federal House service and related congressional terms, committees, and district representation. office holder may feature political figures outside elected legislative office or mixed public roles, whereas congressman excludes state legislators and other non-House offices."
+            },
+            "agent, person, noble||agent, person, office holder": {
+                "layer": 2,
+                "gt": "agent, person, noble",
+                "pred": "agent, person, office holder",
+                "class_a": "agent, person, noble",
+                "class_b": "agent, person, office holder",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "noble is centered on medieval and early-modern nobles, princes, dukes, counts, landgraves, barons, chieftains, and dynasts identified by birth, marriage, children, and succession in royal or territorial houses, whereas office holder is centered on modern politicians and officeholders identified by party, legislature, ministry, province, or elected post. noble entries usually foreground aristocratic rank, lineage, and rule over named realms like Pomerania, Milan, Holstein-Gottorp, or the Tuoba territory, whereas office holder entries foreground career progression in offices such as prime minister, senator, provincial politician, vice governor, or EU commissioner. noble often includes family-tree details, hereditary titles, and dynastic relationships like sons, daughters, and marriages, whereas office holder typically emphasizes electoral service, cabinet posts, legislative seats, and administrative appointments. noble may overlap with state service or court roles, but only when those roles are attached to noble status and succession, whereas office holder is about public political careers even when the person also has honors, religious office, or bureaucratic authority."
+            },
+            "agent, person, office holder||agent, politician, senator": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, politician, senator",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, politician, senator",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "office holder entries are broad political biographies of officeholders across many systems—provincial MLAs, prime ministers, EU commissioners, party leaders, vice governors, cabinet figures, and first ladies/congresswomen—whereas senator is narrowly centered on U.S. Senators and closely related senatorial-office politicians. office holder often mixes legislative, executive, and diplomatic roles with career progression, ministries, constituencies, and party office, whereas senator repeatedly foregrounds Senate service, Senate vacancies, committee chairmanships, and short or full terms in the United States Senate. office holder documents may describe Canadian, British, Philippine, Japanese, Chinese, or Myanmar figures with titles like “First Vice President of the European Commission,” “Vice Governor,” or “Member of the Legislative Assembly,” whereas senator documents consistently frame the person as a “United States Senator” from a state. office holder can include political spouses or other public-office figures whose relevance extends beyond the Senate model, whereas senator excludes non-senatorial politicians unless Senate service is central."
+            },
+            "agent, person, office holder||agent, politician, governor": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, politician, governor",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, politician, governor",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "office holder is made up of biographical entries on legislators and other political officeholders such as MLAs, prime ministers, peers, commissioners, senators, Diet members, first ladies, and vice governors, whereas governor is centered on executive governors, including “Governor,” “Executive Governor,” and “military Governor” of states, provinces, or territories. office holder documents usually emphasize party affiliation, constituencies, ministries, cabinet posts, and legislative careers, whereas governor documents focus on a governorship’s jurisdiction and term dates like “served as Governor of Mississippi” or “Governor of Coahuila.” office holder often includes broader political progression and related offices in parliament, cabinet, or the European Commission, whereas governor is identified by a single executive office in a state or province rather than legislative membership. office holder may mention political influence without a governorship, while governor is distinguished specifically by holding the governor’s office itself."
+            },
+            "agent, person, office holder||agent, person, noble": {
+                "layer": 2,
+                "gt": "agent, person, office holder",
+                "pred": "agent, person, noble",
+                "class_a": "agent, person, office holder",
+                "class_b": "agent, person, noble",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "office holder entries are biographies of modern political officeholders and party politicians—such as MLAs, prime ministers, MPs, commissioners, vice governors, senators, and cabinet figures—whereas noble entries center on aristocrats, dynasts, princes, dukes, counts, and chieftains tied to royal houses and territorial succession. office holder commonly gives electoral offices, constituencies, ministries, party labels, cabinet posts, and career progression in governments, whereas noble emphasizes birth/descent, marriages, children, titles, and inheritance of realms or noble rank. office holder documents often mention legislatures like the Legislative Assembly, House of Representatives, Diet, or European Commission, whereas noble documents foreground courts, duchies, principalities, and rulership over named lands such as Milan, Pomerania, or East Frisia. office holder may include public service outside politics only as background, whereas noble keeps the focus on noble identity even when the person also held ecclesiastical or administrative offices."
+            },
+            "agent, politician, president||agent, person, military person": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, person, military person",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, person, military person",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president is about heads of state or government and top executive officeholders—presidents, vice presidents, governors, chancellors, and regional presidents—whereas military person is about military personnel, guerrilla leaders, and resistance fighters. president entries usually frame a biography around holding office terms, succession, and public administration, whereas military person biographies center on combat service, battlefield command, underground work, wounds, escapes, and deaths in action. president commonly includes political or colonial posts like interim governor, vice-chancellor, or president of a republic, whereas military person emphasizes ranks and wartime roles such as sergeant, captain, general, courier, or otaman in wars and uprisings. president may mention party or government background, but military person highlights military honors like the Medal of Honor, Hero of the Soviet Union, or Silver Star and the actions that earned them."
+            },
+            "agent, politician, president||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president centers on top executive officeholders such as presidents, vice presidents, governors, chancellors, interim governors, and regional presidents, whereas member of parliament centers on elected MPs in Westminster, the Canadian House of Commons, the Australian House of Representatives, and similar parliaments. president documents usually describe who held a country, colony, province, or short-lived republic’s highest office and for what term, whereas member of parliament documents emphasize constituency or riding names, election results, and successive parliamentary terms. president often includes executive titles tied to state leadership and replacement in office, whereas member of parliament repeatedly uses party labels like Labour, Liberal, Conservative, Progressive, CCF, SDLP, or Labor to identify parliamentary careers. president may mention political or military background but focuses on the person’s top governing role, whereas member of parliament commonly includes local or legislative careers and excludes cabinetless local officeholders and non-MP figures."
+            },
+            "agent, person, philosopher||agent, politician, member of parliament": {
+                "layer": 2,
+                "gt": "agent, person, philosopher",
+                "pred": "agent, politician, member of parliament",
+                "class_a": "agent, person, philosopher",
+                "class_b": "agent, politician, member of parliament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "philosopher is centered on philosophers and philosopher-scholars—often university professors, deans, or directors—writing on topics like ethics, political philosophy, epistemology, philosophy of science, language, and Stoicism, whereas member of parliament is centered on elected MPs in Westminster, the Canadian House of Commons, or the Australian House of Representatives with party labels, ridings, and parliamentary terms. philosopher documents describe intellectual work such as analytic theory, democratic theory, rational choice, civil disobedience, and naturalized epistemology, whereas member of parliament documents describe office-holding careers, election victories, defeats, and service in specific parliaments. philosopher often includes figures identified primarily as philosophers even when they also write essays or hold academic posts, whereas member of parliament requires political identity first, such as Labour, Liberal, Conservative, SDLP, or Labor membership. philosopher may include historically philosophical figures like Thoreau, Zeno, Machiavelli, or Quine because philosophy is central to their profile, whereas member of parliament includes politicians whose biographies revolve around constituencies, elections, and legislative tenure rather than philosophical contribution."
+            },
+            "agent, politician, president||agent, educational institution, university": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, educational institution, university",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, educational institution, university",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president is about top executive officeholders such as presidents, vice presidents, governors, chancellors, and interim governors, whereas university is about universities and their subunits such as faculties, colleges, institutes, branch campuses, and medical programs. president documents usually name a person, office, term dates, and political or colonial role, whereas university documents usually name an institution, campus, faculty, degree offerings, and academic structure. president often centers on brief biographies of officials “in office,” whereas university centers on educational organizations with campuses, departments, and training or research programs. president may include leaders of short-lived republics or autonomous regions, whereas university includes public, private, or chartered higher-education entities like medical schools, business schools, and institutes."
+            },
+            "work, written work, poem||agent, writer, poet": {
+                "layer": 2,
+                "gt": "work, written work, poem",
+                "pred": "agent, writer, poet",
+                "class_a": "work, written work, poem",
+                "class_b": "agent, writer, poet",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "poem is about individual poems, ballads, prose poems, narrative-poems, and love-cycles by named poets, whereas poet is about the poets and verse writers themselves, identified by birthplace, residence, school, bardic name, awards, or literary roles. poem documents usually give a poem title plus form, collection, and publication details, whereas poet documents give a person’s biography and poetic identity rather than the text of a poem. poem includes specific verse works such as “The Glove,” “Voyages,” or “The City,” whereas poet includes figures like Gwerful Mechain, Haldreyn, or Edmund John who are described as poets, storytellers, or bards. poem often emphasizes verse structure and genre terms like rhyme royal, nonsense verse, or symbolic lyric, whereas poet emphasizes where the poet lived, what groups they belonged to, or what magazines and awards they had."
+            },
+            "agent, politician, president||agent, politician, office holder": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, politician, office holder",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, politician, office holder",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president is mainly about top executive officeholders such as presidents, vice presidents, governors, chancellors, interim governors, and regional presidents in colonies, republics, or provinces, whereas office holder is broader political biography centered on legislators, party politicians, senators, MPs, commissioners, and cabinet figures. president entries usually foreground terms in office, succession, and “head of state/head of government” roles, whereas office holder entries more often list constituencies, parties, parliamentary service, ministries, and career progression. president commonly includes short-lived or special executive posts like interim governor or head of a republic, whereas office holder commonly includes regular elected or appointed political offices such as MLA, U.S. senator, House member, or European commissioner. president excludes academics, judges, clerics, and ordinary officials unless their top executive role is central, whereas office holder can include politicians whose biographies mix law, administration, and legislative service as long as the political office is the focus."
+            },
+            "agent, politician, president||agent, politician, governor": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, politician, governor",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, politician, governor",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president centers on heads of state or top government executives such as presidents, vice presidents, governors, chancellors, and interim governors, often in colonies, short-lived republics, or autonomous regions, whereas governor focuses specifically on state, provincial, or territorial governors like “Governor of Coahuila,” “Governor of Hong Kong,” or “Executive Governor of Yobe State.” president entries commonly include national or supra-regional leadership titles and term spans tied to the highest office in a polity, whereas governor entries emphasize subnational governorships with explicit jurisdiction names and office dates. president often includes other top executive roles like vice-chancellor or chancellor when they are the principal office of the biography, whereas governor excludes such offices and sticks to governorships. president may feature colonial or transitional rulers and short-lived republic leaders, whereas governor is mainly 19th–21st century provincial or city executive governors, often politicians, lawyers, military officers, or colonial administrators."
+            },
+            "agent, politician, president||agent, person, noble": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, person, noble",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, person, noble",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president centers on presidents, vice presidents, governors, chancellors, and vice-chancellors holding modern executive office in states, colonies, or provinces, whereas noble centers on princes, dukes, counts, barons, landgraves, and chieftains tied to dynasties and noble houses. president documents usually identify a person by term dates in office, interim appointments, party or military background, and administrative posts, whereas noble documents emphasize birth and descent, marriages, children, succession, and inheritance of titles or realms. president often includes politicians and officials whose significance is their top executive role in government, whereas noble excludes generic politicians and instead focuses on aristocrats ruling or serving within royal courts and territorial lordships. president tends to describe officeholding biographies in republics, provinces, and autonomous regions, whereas noble tends to describe medieval or early-modern noble lineages in kingdoms, principalities, and duchies."
+            },
+            "agent, politician, president||agent, person, religious": {
+                "layer": 2,
+                "gt": "agent, politician, president",
+                "pred": "agent, person, religious",
+                "class_a": "agent, politician, president",
+                "class_b": "agent, person, religious",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "president is about officeholders in top executive or governmental roles—presidents, vice presidents, governors, chancellors, interim governors, and regional presidents—whereas religious is about religious figures such as monks, priests, abbesses, abbots, deans, and lay disciples. president entries usually stress terms in office, states or colonies, political party or military background, and succession in government, whereas religious entries stress ordination, abbot or temple posts, sect or lineage like Theravada, Sōtō Zen, Rinzai, or Benedictine, and spiritual teaching. president commonly includes heads of state or government in countries, provinces, or short-lived republics, whereas religious centers on Buddhist, Jain, or Catholic religious lives and communities. president may mention officials like secretaries or lawyers only when they held the top executive post, whereas religious may mention scholars, retreat directors, or authors only when the biography is fundamentally about religious vocation and practice."
+            },
+            "agent, politician, prime minister||agent, politician, senator": {
+                "layer": 2,
+                "gt": "agent, politician, prime minister",
+                "pred": "agent, politician, senator",
+                "class_a": "agent, politician, prime minister",
+                "class_b": "agent, politician, senator",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "prime minister centers on national executive leaders—prime ministers or equivalent heads of government—identified with a country and office, often with exact dates in office and biographical notes, whereas senator centers on U.S. senators, including brief appointees, full-term senators, and committee chairmen. prime minister documents repeatedly feature sovereign leadership roles like “Prime Minister of Jordan,” “Prime Minister of Australia,” or “Prime Minister of Turkey,” whereas senator documents repeatedly feature “United States Senator from New Jersey,” “United States Senator from Michigan,” or “appointed to the U.S. Senate.” prime minister often includes broader state-level executive leadership and cabinet posts such as minister of the interior, chief of the Royal Court, or governor of a central bank only when tied to a prime ministerial career, whereas senator more often pairs Senate service with other roles like governor, mayor, state legislator, lawyer, industrialist, or university president. prime minister is about governing the national government itself, whereas senator is about legislative senatorial office and related Senate committee positions."
+            },
+            "agent, politician, prime minister||agent, politician, mayor": {
+                "layer": 2,
+                "gt": "agent, politician, prime minister",
+                "pred": "agent, politician, mayor",
+                "class_a": "agent, politician, prime minister",
+                "class_b": "agent, politician, mayor",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "prime minister centers on national executive officeholders such as “Prime Minister of Jordan,” “Prime Minister of Australia,” or “Prime Minister of Turkey,” whereas mayor centers on municipal roles like “mayor of Victoria,” “Mayor of Cupertino,” or “Mayor of Cosenza.” prime minister documents usually name the country and state-level office, often with exact dates in office and biographical notes, whereas mayor documents usually name a city, commune, or town and a local title such as mayor, commissioner, alderman, or council member. prime minister includes cabinet-level leaders and comparable sovereign executives who lead the government, whereas mayor includes local politicians serving on city councils or as municipal commissioners within a specific municipality. prime minister may mention other offices only as supporting biographical context, whereas mayor is defined by the municipal office itself and often pairs it with local administrative titles."
+            },
+            "agent, politician, prime minister||agent, person, economist": {
+                "layer": 2,
+                "gt": "agent, politician, prime minister",
+                "pred": "agent, person, economist",
+                "class_a": "agent, politician, prime minister",
+                "class_b": "agent, person, economist",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "prime minister is about national executive officeholders—prime ministers, former prime ministers, and similar heads of government—usually identified by country, office, and dates in office, whereas economist is about economists and economic scholars whose work centers on macroeconomics, monetary and international financial systems, economic history, econometrics, and the history of economic thought. prime minister documents repeatedly emphasize political leadership and state roles such as “Prime Minister of Jordan,” “Prime Minister of Australia,” “Prime Minister of Afghanistan,” and “Prime Minister of Romania,” whereas economist documents foreground academic titles like “Professor of Economics,” “Chief Economist of the IMF,” and “Professor Emeritus of econometrics.” prime minister entries focus on governing, cabinets, and national political tenure, whereas economist entries focus on research themes and keywords like the gold standard, Bretton Woods, international monetary system, financial crisis, and business cycles. prime minister may include biographical notes about other public posts, but the key identifier is sovereign executive office; economist may include policy work or institutional roles, but the key identifier is economics as the primary field."
+            },
+            "agent, politician, prime minister||agent, politician, governor": {
+                "layer": 2,
+                "gt": "agent, politician, prime minister",
+                "pred": "agent, politician, governor",
+                "class_a": "agent, politician, prime minister",
+                "class_b": "agent, politician, governor",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "prime minister centers on national heads of government and comparable sovereign executive leaders—entries typically say “Prime Minister of X,” “eighth Prime Minister,” or list multiple terms in office—whereas governor centers on state, provincial, territorial, or colonial governors, such as “Governor of Mississippi,” “Executive Governor of Yobe State,” or “Governor of Hong Kong.” prime minister documents usually pair the office with country-level leadership and cabinet or government roles, whereas governor documents emphasize subnational jurisdiction and the explicit governorship title. prime minister often includes biographical notes tied to national politics, foreign affairs, or broader state leadership, whereas governor more often includes election, appointment, or military-administration details for a specific state or province. prime minister can mention other offices only as supporting context to prime-ministerial status, whereas governor is identified primarily by “governor” language and a local or regional term of office."
+            },
+            "place, race track, racecourse||event, race, horse race": {
+                "layer": 2,
+                "gt": "place, race track, racecourse",
+                "pred": "event, race, horse race",
+                "class_a": "place, race track, racecourse",
+                "class_b": "event, race, horse race",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "racecourse covers horse-racing venues and race meetings themselves—racetracks, racecourses, parks, stadiums, and festival series such as National Hunt, harness/standardbred, or mixed flat-and-jumps courses—whereas horse race covers individual flat Thoroughbred races like derbies, stakes, plates, and maidens run at named racecourses. racecourse commonly includes venue types and live meeting functions such as tote betting, over-jumps racing, harness racing, and racecourse locations, whereas horse race focuses on one annual race’s distance, grade, age conditions, and purse. racecourse often features course identities like Santa Anita Park, Towcester Racecourse, Saratoga Race Course, or Pompano Park, whereas horse race centers on event names like the Epsom Derby, New Zealand Derby, Northern Dancer Stakes, or Summer Mile Stakes. racecourse includes National Hunt, steeplechase, hurdle, and harness-standardbred contexts, whereas horse race excludes steeplechases and is mainly flat racing on turf or dirt."
+            },
+            "place, race track, racecourse||place, sport facility, stadium": {
+                "layer": 2,
+                "gt": "place, race track, racecourse",
+                "pred": "place, sport facility, stadium",
+                "class_a": "place, race track, racecourse",
+                "class_b": "place, sport facility, stadium",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "racecourse is for horse-racing venues and events—racecourses, tracks, and named meetings such as thoroughbred, harness/standardbred, and National Hunt fixtures with terms like flat racing, jumps, hurdles, turf, sprint, and tote betting—whereas stadium is for multipurpose sports stadiums and ovals mainly used for football, rugby, baseball, cricket, and similar major sports. racecourse documents usually identify the site explicitly as a racecourse or racetrack and focus on the racing code, track layout, and race series, whereas stadium documents emphasize stadium opening dates, seating capacity, home teams, and repeated football matches or finals. racecourse venues are built around horse competition and wagering, whereas stadium venues are built around team sports and event hosting, often as home grounds for clubs or national championships. racecourse excludes greyhound-only or general sports arenas, whereas stadium often includes multi-use stadiums with sponsor names, retractable turf, or other facilities not tied to horse racing."
+            },
+            "agent, presenter, radio host||agent, broadcaster, television station": {
+                "layer": 2,
+                "gt": "agent, presenter, radio host",
+                "pred": "agent, broadcaster, television station",
+                "class_a": "agent, presenter, radio host",
+                "class_b": "agent, broadcaster, television station",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "radio host is about on-air people—radio presenters, DJs, hosts, announcers, and podcast or TV personalities on outlets like BBC Radio 1, BBC Radio 5 Live, Absolute Radio, STV, and Sky Sports News—whereas television station is about channels, feeds, and blocks such as ONTV, CNN International Asia Pacific, MTV Ireland, Comedy Central Belgium, and Disney Junior Romania. radio host documents name individuals and their presenting roles on shows like Sportsweek, The Mike O’Meara Show, or STV News, whereas television station documents describe subscription or cable networks, regional editions, and program blocks with schedules, ownership, and distribution. radio host centers on broadcasting talent who host or anchor content, whereas television station centers on the media service itself, such as a 24-hour entertainment channel, a pay-TV feed, or a cable network. radio host often includes personality figures who may also be DJs or sports analysts, whereas television station excludes people entirely and focuses on the channel brand and its programming mix, like comedy, kids, music, news, or sports."
+            },
+            "agent, sports league, rugby league||event, sports event, mixed martial arts event": {
+                "layer": 2,
+                "gt": "agent, sports league, rugby league",
+                "pred": "event, sports event, mixed martial arts event",
+                "class_a": "agent, sports league, rugby league",
+                "class_b": "event, sports event, mixed martial arts event",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "rugby league is made up of domestic rugby union competitions run by national or regional unions, with club leagues, regional divisions, promotion/relegation, pools, and knockout shields or cups, whereas mixed martial arts event is made up of named professional combat-sports events such as UFC, Pride, K-1, Strikeforce, W.A.K.O., and IFBB cards. rugby league documents usually identify a league level, clubs, reserve sides, and advancement between divisions, whereas mixed martial arts event documents center on a specific event title, promoter, date, venue, city, and a fight card or tournament bracket. rugby league focuses on rugby union competitions within one country or region, whereas mixed martial arts event focuses on kickboxing, mixed martial arts, shoot boxing, or bodybuilding events rather than team leagues. rugby league often includes season structure and standings like “top tier,” “second level,” or “relegated teams,” whereas mixed martial arts event often lists finalists, champions, attendance, and broadcast details for a single event."
+            },
+            "work, musical work, single||work, song, eurovision song contest entry": {
+                "layer": 2,
+                "gt": "work, musical work, single",
+                "pred": "work, song, eurovision song contest entry",
+                "class_a": "work, musical work, single",
+                "class_b": "work, song, eurovision song contest entry",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "single is about ordinary recorded songs and singles in popular music, whereas eurovision song contest entry is specifically about Eurovision Song Contest entry songs for a country and year. single documents emphasize release history such as album track, first single, b-side, re-recording, chart positions, and certifications, whereas eurovision song contest entry documents emphasize contest facts such as performer, language, running order, points, final placing, and the next national representative. single often includes versions, covers, and multiple commercial releases of the same track, whereas eurovision song contest entry centers on one official entry performance and its Eurovision result. single can cover any genre or artist context, whereas eurovision song contest entry is limited to national representative songs tied to the Eurovision contest."
+            },
+            "agent, sports league, rugby league||event, tournament, soccer tournament": {
+                "layer": 2,
+                "gt": "agent, sports league, rugby league",
+                "pred": "event, tournament, soccer tournament",
+                "class_a": "agent, sports league, rugby league",
+                "class_b": "event, tournament, soccer tournament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "rugby league is mainly domestic rugby union club competition—such as regional leagues, premierships, shields, and cup fixtures run by rugby unions with promotion/relegation and reserve or club sides—whereas soccer tournament is football (soccer) tournaments and cups, often under UEFA, FIFA, or national football associations. rugby league documents center on rugby union structures like tiers, national or regional unions, and club championships, whereas soccer tournament documents emphasize football formats like knockout cups, group stages, round robins, and finals. rugby league is usually country-specific domestic league play, whereas soccer tournament more often includes international or regional editions such as UEFA, Oceania, Africa, or Hong Kong football competitions. rugby league also includes rugby sevens or all-stars only when they are rugby union events, whereas soccer tournament excludes rugby entirely and focuses on association football, futsal, and related tournament results."
+            },
+            "place, route of transportation, railway line||agent, organisation, public transit system": {
+                "layer": 2,
+                "gt": "place, route of transportation, railway line",
+                "pred": "agent, organisation, public transit system",
+                "class_a": "place, route of transportation, railway line",
+                "class_b": "agent, organisation, public transit system",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "railway line is usually a named heavy-rail or metro service line such as a “railway line,” “Line 2,” “Red Line,” or “District,” with termini, branches, stations, operators, gauge, electrification, and opening/closure dates, whereas public transit system is a narrow-gauge railroad or tramway, often 2 ft to 3 ft, that runs a short local or isolated route. railway line documents describe modern commuter, regional, freight, or rapid-transit routes like the Culoz–Modane railway or Metra Electric District, whereas public transit system documents focus on small lines serving mines, ghost towns, towns, or street tramways like the Monson Railroad or Alford and Sutton Tramway. railway line commonly includes standard-gauge or broad-gauge systems and metro-style services with multiple stations and connections, whereas public transit system repeatedly emphasizes antique equipment, steam or horse traction, stub switches, and link-and-pin couplers. railway line is about the line or service itself within an active network, whereas public transit system is about heritage-leaning, lightly built, often historic narrow-gauge railroads and tramways."
+            },
+            "event, tournament, soccer tournament||agent, sports league, soccer league": {
+                "layer": 2,
+                "gt": "event, tournament, soccer tournament",
+                "pred": "agent, sports league, soccer league",
+                "class_a": "event, tournament, soccer tournament",
+                "class_b": "agent, sports league, soccer league",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "soccer tournament is about football tournaments and cups such as the Hong Kong FA Cup, UEFA Futsal Cup, and Polynesia Cup, whereas soccer league is about top-level women’s football leagues and championships like the Bulgarian national championship and Kyrgyzstan League Women. soccer tournament documents usually center on editions, finals, knockout rounds, group stages, round-robin qualifiers, defending champions, and qualification to larger events, whereas soccer league documents center on season-long league tables, double round robin play, and determining a domestic champion. soccer tournament includes club, youth, futsal, and national-team competitions across regional or continental cups, whereas soccer league is specifically senior women’s top-flight competitions run by a national association. soccer tournament often mentions cups, shields, trophies, and tournament brackets, whereas soccer league more often mentions closed leagues, a fixed small number of teams, and sometimes no relegation or no second women’s division."
+            },
+            "event, tournament, soccer tournament||event, societal event, military conflict": {
+                "layer": 2,
+                "gt": "event, tournament, soccer tournament",
+                "pred": "event, societal event, military conflict",
+                "class_a": "event, tournament, soccer tournament",
+                "class_b": "event, societal event, military conflict",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "soccer tournament covers football competitions such as cups, tournaments, qualifiers, and league cups, with recurring editions, group stages, knockouts, finals, defending champions, host nations, and qualification slots, whereas military conflict covers discrete military engagements such as battles, sieges, raids, offensives, and clashes with commanders, troop movements, casualties, captures, and surrender. soccer tournament documents are organized around teams, scorelines, rounds, and tournament formats like round-robin or single-elimination, whereas military conflict documents are organized around opposing forces, attacks, retreats, and battlefield outcomes. soccer tournament often names events by season or edition, like “2014–15 UEFA Futsal Cup” or “1987–88 Albanian Cup,” whereas military conflict is usually named by place and date, like “Battle of Appomattox Court House” or “Siege of Fallujah (2016).” soccer tournament may mention winners advancing to larger football events, while military conflict may mention captured militants, surrendered armies, or heavy casualties."
+            },
+            "agent, athlete, swimmer||agent, athlete, rower": {
+                "layer": 2,
+                "gt": "agent, athlete, swimmer",
+                "pred": "agent, athlete, rower",
+                "class_a": "agent, athlete, swimmer",
+                "class_b": "agent, athlete, rower",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "swimmer is about competitive swimmers and aquatic athletes, with recurring terms like freestyle, backstroke, butterfly, breaststroke, individual medley, relay, open water, heats, semifinals, and finals, whereas rower is about rowers and scullers in events like coxless pair, coxless fours, coxed eights, double sculls, and quad sculls. swimmer documents usually center on Olympic, Asian Games, Pan American Games, or NCAA swimming results and records, whereas rower documents center on Olympic and European rowing medals and boat classes. swimmer may mention swimming coaches or the occasional water polo role, but the core identity is still a swimmer; rower stays focused on rowing specialization and German teams or clubs such as SV/SC Dynamo. swimmer athletes compete in the pool or open water and are described by stroke and distance, whereas rower athletes compete in boats and are described by crew size and sculling or sweep events."
+            },
+            "agent, organisation member, sports team member||work, periodical literature, newspaper": {
+                "layer": 2,
+                "gt": "agent, organisation member, sports team member",
+                "pred": "work, periodical literature, newspaper",
+                "class_a": "agent, organisation member, sports team member",
+                "class_b": "work, periodical literature, newspaper",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "sports team member is about intercollegiate men’s soccer teams, championships, and season results tied to universities or conferences like NCAA Division I, Conference USA, Atlantic 10, and CIS, whereas newspaper is about newspapers and official gazettes published by a city, country, diocese, or community. sports team member documents name teams, mascots, coaches, home fields, titles, and finals, whereas newspaper documents name periodicals, editors, ownership, circulation, language, and publication history. sports team member centers on sports competition and player/team performance in association football, whereas newspaper centers on regular printed news media such as daily, weekly, official daily, or tabloid newspapers. sports team member commonly uses school and team identifiers like university names and conference membership, whereas newspaper commonly uses newspaper names like “Official Daily,” “Advocate,” “Hírlap,” or “Press” and describes editorial stance or audience."
+            },
+            "agent, organisation member, sports team member||agent, sports team, hockey team": {
+                "layer": 2,
+                "gt": "agent, organisation member, sports team member",
+                "pred": "agent, sports team, hockey team",
+                "class_a": "agent, organisation member, sports team member",
+                "class_b": "agent, sports team, hockey team",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "sports team member is about intercollegiate men’s soccer programs and championships tied to universities, conferences, and NCAA/CIS seasons, whereas hockey team is about ice hockey clubs and teams tied to cities, rinks/arenas, and hockey leagues. sports team member documents usually name a school or mascot like Saint Louis Billikens or Charlotte 49ers and discuss coaches, home fields, finals, and titles, whereas hockey team documents usually name a club by place or hockey club name like Berkut HC or HC Sierre-Anniviers and discuss arenas, founding, league play, and championship records. sports team member focuses on association football/soccer results and postseason tournaments, whereas hockey team focuses on ice hockey competition in national leagues, junior leagues, or historical club championships. sports team member includes transfer-window material only when it is clearly football/soccer-related, whereas hockey team excludes football and stays explicitly within hockey team/club descriptions."
+            },
+            "agent, person, religious||agent, cleric, saint": {
+                "layer": 2,
+                "gt": "agent, person, religious",
+                "pred": "agent, cleric, saint",
+                "class_a": "agent, person, religious",
+                "class_b": "agent, cleric, saint",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "religious centers on Buddhist and Jain religious figures and teachers—Theravada monks, Sōtō/Rinzai priests, Zen abbots, Jain scholars, and lay disciples—whereas saint centers on Christian saints and church figures such as bishops, nuns, abbots, martyrs, and Servants of God. religious entries often mention ordination, temple or zendo posts, lineages, councils, and practices like jhanas, sesshin, and Sallekhana, whereas saint entries emphasize canonization or beatification status, feast days, dioceses, religious orders, martyrdom, and miracle traditions. religious commonly profiles meditation teachers, retreat directors, and scripture compilers tied to Buddhist/Jain institutions, whereas saint profiles saintly lives in Catholic or Orthodox settings, including conversions, hermit lives, and holy reputations. religious may include Christian-related religious superiors only as part of a broader comparative religious set, whereas saint is specifically about Christian saints and holy persons as such, not general clergy bios."
+            },
+            "place, settlement, town||place, settlement, village": {
+                "layer": 2,
+                "gt": "place, settlement, town",
+                "pred": "place, settlement, village",
+                "class_a": "place, settlement, town",
+                "class_b": "place, settlement, village",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "town entries are municipalities, towns, townships, sub-prefectures, or similar local administrative settlements, whereas village entries are explicitly villages. town documents often use broader administrative labels such as county, district, region, municipality, or constituency and may include population, roads, borders, bridges, beaches, or local institutions, whereas village documents repeatedly use village-style hierarchy like gmina, rural district, county, and voivodeship/province. town place descriptions are usually town-level listings with civic status or incorporation history, whereas village descriptions are mainly census-style location statements with phrases like “lies approximately” and nearby towns or regional capitals. town can include non-village settlement types across Africa, North America, and Mexico, whereas village is dominated by rural villages, especially in Poland and Iran/Turkey."
+            },
+            "agent, cleric, saint||agent, fictional character, mythological figure": {
+                "layer": 2,
+                "gt": "agent, cleric, saint",
+                "pred": "agent, fictional character, mythological figure",
+                "class_a": "agent, cleric, saint",
+                "class_b": "agent, fictional character, mythological figure",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "saint is built around Roman Catholic and Christian holy figures—saints, blesseds, martyrs, bishops, abbots, nuns, monks, hermits, and Servants of God—usually identified by feast day, diocese, religious order, canonization status, martyrdom, conversion, or miracle traditions, whereas mythological figure is built around Greek mythological figures such as sons, daughters, kings, nymph-born heroes, culture heroes, and eponymous founders. saint entries center on ecclesiastical life and sanctity, with terms like “Servant of God,” “beatified,” “canonized,” “feast day,” and “Roman Catholic Church,” whereas mythological figure entries center on genealogy and legend, with phrases like “son of Poseidon,” “daughter of Helios,” “first king,” and “derived its name.” saint figures are presented as historical or hagiographic persons tied to monasteries, dioceses, missions, and martyrdom, whereas mythological figure figures are presented as mythic notices tied to local places, rites, inventions, or an etiological deed or fate. saint may include saints with traditions or miracles, but mythological figure typically includes brief catalog-style myths about ancestry, a single notable action, or being the eponym of a city or tribe."
+            },
+            "event, tournament, tennis tournament||event, tournament, womens tennis association tournament": {
+                "layer": 2,
+                "gt": "event, tournament, tennis tournament",
+                "pred": "event, tournament, womens tennis association tournament",
+                "class_a": "event, tournament, tennis tournament",
+                "class_b": "event, tournament, womens tennis association tournament",
+                "count": 1,
+                "rate": 0.1,
+                "criteria": "tennis tournament is mostly active, editioned ATP Challenger, WTA, and ITF circuit tournament records from specific years, whereas womens tennis association tournament often frames the same kind of events as defunct, historical, or discontinued tournaments. tennis tournament repeatedly emphasizes one-week tournament editions, prize money, and current tour status like ATP Challenger Tour, WTA Tour, or ITF Women’s Circuit, whereas womens tennis association tournament more often stresses years held, replacement status, or cancellation history. tennis tournament documents usually describe present-event branding such as “Open,” “Challenger,” “Cup,” or “Championships” with a venue and date range, whereas womens tennis association tournament more often uses legacy labels tied to older circuits like WCT, Grand Prix, or older WTA/ITF events. tennis tournament focuses on contemporary pro event editions on hard, indoor hard, outdoor hard, or clay courts, whereas womens tennis association tournament includes more historical tournament descriptions spanning inactive periods and older professional eras."
+            }
+        }
+    }
+}

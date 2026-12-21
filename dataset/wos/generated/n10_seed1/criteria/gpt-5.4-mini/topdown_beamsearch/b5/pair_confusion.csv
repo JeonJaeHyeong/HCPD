@@ -1,0 +1,338 @@
+layer,gt,pred,class_a,class_b,count,rate
+1,"medical science, depression","medical science, headache","medical science, depression","medical science, headache",1,0.5
+1,"medical science, headache","medical science, migraine","medical science, headache","medical science, migraine",4,0.4
+1,"medical science, irritable bowel syndrome","medical science, digestive health","medical science, irritable bowel syndrome","medical science, digestive health",4,0.4
+1,"medical science, psoriatic arthritis","medical science, psoriasis","medical science, psoriatic arthritis","medical science, psoriasis",4,0.4
+1,"psychology, antisocial personality disorder","medical science, addiction","psychology, antisocial personality disorder","medical science, addiction",3,0.3
+1,"medical science, asthma","biochemistry, immunology","medical science, asthma","biochemistry, immunology",3,0.3
+1,"medical science, diabetes","medical science, heart disease","medical science, diabetes","medical science, heart disease",3,0.3
+1,"medical science, emergency contraception","medical science, birth control","medical science, emergency contraception","medical science, birth control",3,0.3
+1,"medical science, lymphoma","medical science, cancer","medical science, lymphoma","medical science, cancer",3,0.3
+1,"mechanical engineering, machine design","electrical engineering, electric motor","mechanical engineering, machine design","electrical engineering, electric motor",3,0.3
+1,"medical science, multiple sclerosis","biochemistry, immunology","medical science, multiple sclerosis","biochemistry, immunology",3,0.3
+1,"medical science, polycythemia vera","medical science, myelofibrosis","medical science, polycythemia vera","medical science, myelofibrosis",3,0.3
+1,"biochemistry, polymerase chain reaction","medical science, cancer","biochemistry, polymerase chain reaction","medical science, cancer",3,0.3
+1,"psychology, prosocial behavior","psychology, media violence","psychology, prosocial behavior","psychology, media violence",3,0.3
+1,"medical science, sprains and strains","medical science, children's health","medical science, sprains and strains","medical science, children's health",3,0.3
+1,"mechanical engineering, thermodynamics","mechanical engineering, materials engineering","mechanical engineering, thermodynamics","mechanical engineering, materials engineering",3,0.3
+1,"psychology, depression","medical science, mental health","psychology, depression","medical science, mental health",2,0.25
+1,"computer science, algorithm design","electrical engineering, control engineering","computer science, algorithm design","electrical engineering, control engineering",2,0.2
+1,"computer science, algorithm design","computer science, distributed computing","computer science, algorithm design","computer science, distributed computing",2,0.2
+1,"medical science, atrial fibrillation","medical science, heart disease","medical science, atrial fibrillation","medical science, heart disease",2,0.2
+1,"psychology, attention","computer science, software engineering","psychology, attention","computer science, software engineering",2,0.2
+1,"psychology, attention","medical science, cancer","psychology, attention","medical science, cancer",2,0.2
+1,"medical science, bipolar disorder","psychology, schizophrenia","medical science, bipolar disorder","psychology, schizophrenia",2,0.2
+1,"psychology, borderline personality disorder","psychology, schizophrenia","psychology, borderline personality disorder","psychology, schizophrenia",2,0.2
+1,"computer science, computer vision","computer science, image processing","computer science, computer vision","computer science, image processing",2,0.2
+1,"electrical engineering, electrical circuits","medical science, heart disease","electrical engineering, electrical circuits","medical science, heart disease",2,0.2
+1,"electrical engineering, electricity","civil engineering, solar energy","electrical engineering, electricity","civil engineering, solar energy",2,0.2
+1,"mechanical engineering, internal combustion engine","electrical engineering, electricity","mechanical engineering, internal combustion engine","electrical engineering, electricity",2,0.2
+1,"electrical engineering, lorentz force law","electrical engineering, electric motor","electrical engineering, lorentz force law","electrical engineering, electric motor",2,0.2
+1,"mechanical engineering, manufacturing engineering","computer science, software engineering","mechanical engineering, manufacturing engineering","computer science, software engineering",2,0.2
+1,"medical science, menopause","medical science, osteoporosis","medical science, menopause","medical science, osteoporosis",2,0.2
+1,"medical science, migraine","medical science, headache","medical science, migraine","medical science, headache",2,0.2
+1,"biochemistry, northern blotting","medical science, heart disease","biochemistry, northern blotting","medical science, heart disease",2,0.2
+1,"computer science, operating systems","civil engineering, construction management","computer science, operating systems","civil engineering, construction management",2,0.2
+1,"medical science, parenting","medical science, children's health","medical science, parenting","medical science, children's health",2,0.2
+1,"psychology, person perception","psychology, social cognition","psychology, person perception","psychology, social cognition",2,0.2
+1,"electrical engineering, pid controller","electrical engineering, control engineering","electrical engineering, pid controller","electrical engineering, control engineering",2,0.2
+1,"psychology, prenatal development","biochemistry, human metabolism","psychology, prenatal development","biochemistry, human metabolism",2,0.2
+1,"psychology, problem-solving","psychology, depression","psychology, problem-solving","psychology, depression",2,0.2
+1,"medical science, psoriasis","medical science, skin care","medical science, psoriasis","medical science, skin care",2,0.2
+1,"medical science, psoriatic arthritis","medical science, rheumatoid arthritis","medical science, psoriatic arthritis","medical science, rheumatoid arthritis",2,0.2
+1,"civil engineering, remote sensing","computer science, image processing","civil engineering, remote sensing","computer science, image processing",2,0.2
+1,"psychology, seasonal affective disorder","medical science, bipolar disorder","psychology, seasonal affective disorder","medical science, bipolar disorder",2,0.2
+1,"medical science, senior health","psychology, leadership","medical science, senior health","psychology, leadership",2,0.2
+1,"medical science, skin care","medical science, cancer","medical science, skin care","medical science, cancer",2,0.2
+1,"psychology, social cognition","medical science, autism","psychology, social cognition","medical science, autism",2,0.2
+1,"civil engineering, solar energy","mechanical engineering, thermodynamics","civil engineering, solar energy","mechanical engineering, thermodynamics",2,0.2
+1,"medical science, stress management","medical science, children's health","medical science, stress management","medical science, children's health",2,0.2
+1,"electrical engineering, voltage law","electrical engineering, electrical circuits","electrical engineering, voltage law","electrical engineering, electrical circuits",2,0.2
+1,"medical science, weight loss","mechanical engineering, materials engineering","medical science, weight loss","mechanical engineering, materials engineering",2,0.2
+1,"psychology, depression","psychology, attention","psychology, depression","psychology, attention",1,0.125
+1,"psychology, depression","medical science, cancer","psychology, depression","medical science, cancer",1,0.125
+1,"psychology, depression","medical science, digestive health","psychology, depression","medical science, digestive health",1,0.125
+1,"psychology, depression","medical science, smoking cessation","psychology, depression","medical science, smoking cessation",1,0.125
+1,"psychology, depression","medical science, healthy sleep","psychology, depression","medical science, healthy sleep",1,0.125
+1,"medical science, addiction","medical science, mental health","medical science, addiction","medical science, mental health",1,0.1
+1,"medical science, addiction","medical science, children's health","medical science, addiction","medical science, children's health",1,0.1
+1,"medical science, addiction","medical science, parkinson's disease","medical science, addiction","medical science, parkinson's disease",1,0.1
+1,"computer science, algorithm design","computer science, image processing","computer science, algorithm design","computer science, image processing",1,0.1
+1,"computer science, algorithm design","computer science, computer graphics","computer science, algorithm design","computer science, computer graphics",1,0.1
+1,"medical science, allergies","biochemistry, immunology","medical science, allergies","biochemistry, immunology",1,0.1
+1,"medical science, allergies","medical science, hepatitis c","medical science, allergies","medical science, hepatitis c",1,0.1
+1,"medical science, allergies","medical science, psoriasis","medical science, allergies","medical science, psoriasis",1,0.1
+1,"medical science, allergies","medical science, children's health","medical science, allergies","medical science, children's health",1,0.1
+1,"medical science, allergies","biochemistry, human metabolism","medical science, allergies","biochemistry, human metabolism",1,0.1
+1,"medical science, alzheimer's disease","biochemistry, enzymology","medical science, alzheimer's disease","biochemistry, enzymology",1,0.1
+1,"medical science, alzheimer's disease","medical science, diabetes","medical science, alzheimer's disease","medical science, diabetes",1,0.1
+1,"civil engineering, ambient intelligence","computer science, software engineering","civil engineering, ambient intelligence","computer science, software engineering",1,0.1
+1,"electrical engineering, analog signal processing","computer science, machine learning","electrical engineering, analog signal processing","computer science, machine learning",1,0.1
+1,"medical science, ankylosing spondylitis","medical science, crohn's disease","medical science, ankylosing spondylitis","medical science, crohn's disease",1,0.1
+1,"medical science, ankylosing spondylitis","medical science, psoriatic arthritis","medical science, ankylosing spondylitis","medical science, psoriatic arthritis",1,0.1
+1,"medical science, ankylosing spondylitis","medical science, fungal infection","medical science, ankylosing spondylitis","medical science, fungal infection",1,0.1
+1,"medical science, ankylosing spondylitis","biochemistry, genetics","medical science, ankylosing spondylitis","biochemistry, genetics",1,0.1
+1,"psychology, antisocial personality disorder","psychology, borderline personality disorder","psychology, antisocial personality disorder","psychology, borderline personality disorder",1,0.1
+1,"psychology, antisocial personality disorder","psychology, schizophrenia","psychology, antisocial personality disorder","psychology, schizophrenia",1,0.1
+1,"medical science, anxiety","medical science, senior health","medical science, anxiety","medical science, senior health",1,0.1
+1,"medical science, anxiety","psychology, depression","medical science, anxiety","psychology, depression",1,0.1
+1,"medical science, anxiety","medical science, mental health","medical science, anxiety","medical science, mental health",1,0.1
+1,"medical science, anxiety","medical science, children's health","medical science, anxiety","medical science, children's health",1,0.1
+1,"medical science, atopic dermatitis","medical science, psoriasis","medical science, atopic dermatitis","medical science, psoriasis",1,0.1
+1,"medical science, atopic dermatitis","medical science, allergies","medical science, atopic dermatitis","medical science, allergies",1,0.1
+1,"medical science, atopic dermatitis","medical science, fungal infection","medical science, atopic dermatitis","medical science, fungal infection",1,0.1
+1,"medical science, atopic dermatitis","biochemistry, genetics","medical science, atopic dermatitis","biochemistry, genetics",1,0.1
+1,"medical science, atrial fibrillation","mechanical engineering, thermodynamics","medical science, atrial fibrillation","mechanical engineering, thermodynamics",1,0.1
+1,"medical science, atrial fibrillation","biochemistry, human metabolism","medical science, atrial fibrillation","biochemistry, human metabolism",1,0.1
+1,"psychology, attention","civil engineering, construction management","psychology, attention","civil engineering, construction management",1,0.1
+1,"psychology, attention","medical science, digestive health","psychology, attention","medical science, digestive health",1,0.1
+1,"psychology, attention","mechanical engineering, machine design","psychology, attention","mechanical engineering, machine design",1,0.1
+1,"psychology, attention","medical science, weight loss","psychology, attention","medical science, weight loss",1,0.1
+1,"psychology, attention","computer science, bioinformatics","psychology, attention","computer science, bioinformatics",1,0.1
+1,"medical science, autism","psychology, social cognition","medical science, autism","psychology, social cognition",1,0.1
+1,"medical science, autism","medical science, children's health","medical science, autism","medical science, children's health",1,0.1
+1,"computer science, bioinformatics","medical science, kidney health","computer science, bioinformatics","medical science, kidney health",1,0.1
+1,"computer science, bioinformatics","biochemistry, molecular biology","computer science, bioinformatics","biochemistry, molecular biology",1,0.1
+1,"computer science, bioinformatics","biochemistry, immunology","computer science, bioinformatics","biochemistry, immunology",1,0.1
+1,"medical science, bipolar disorder","psychology, depression","medical science, bipolar disorder","psychology, depression",1,0.1
+1,"medical science, bipolar disorder","medical science, diabetes","medical science, bipolar disorder","medical science, diabetes",1,0.1
+1,"medical science, bipolar disorder","medical science, addiction","medical science, bipolar disorder","medical science, addiction",1,0.1
+1,"medical science, birth control","computer science, bioinformatics","medical science, birth control","computer science, bioinformatics",1,0.1
+1,"medical science, birth control","medical science, emergency contraception","medical science, birth control","medical science, emergency contraception",1,0.1
+1,"medical science, birth control","biochemistry, polymerase chain reaction","medical science, birth control","biochemistry, polymerase chain reaction",1,0.1
+1,"psychology, borderline personality disorder","psychology, depression","psychology, borderline personality disorder","psychology, depression",1,0.1
+1,"psychology, borderline personality disorder","medical science, anxiety","psychology, borderline personality disorder","medical science, anxiety",1,0.1
+1,"psychology, borderline personality disorder","psychology, prosocial behavior","psychology, borderline personality disorder","psychology, prosocial behavior",1,0.1
+1,"psychology, borderline personality disorder","psychology, antisocial personality disorder","psychology, borderline personality disorder","psychology, antisocial personality disorder",1,0.1
+1,"medical science, cancer","mechanical engineering, materials engineering","medical science, cancer","mechanical engineering, materials engineering",1,0.1
+1,"biochemistry, cell biology","medical science, atopic dermatitis","biochemistry, cell biology","medical science, atopic dermatitis",1,0.1
+1,"biochemistry, cell biology","medical science, rheumatoid arthritis","biochemistry, cell biology","medical science, rheumatoid arthritis",1,0.1
+1,"biochemistry, cell biology","computer science, computer vision","biochemistry, cell biology","computer science, computer vision",1,0.1
+1,"psychology, child abuse","medical science, addiction","psychology, child abuse","medical science, addiction",1,0.1
+1,"psychology, child abuse","mechanical engineering, strength of materials","psychology, child abuse","mechanical engineering, strength of materials",1,0.1
+1,"psychology, child abuse","medical science, parenting","psychology, child abuse","medical science, parenting",1,0.1
+1,"psychology, child abuse","medical science, children's health","psychology, child abuse","medical science, children's health",1,0.1
+1,"medical science, children's health","medical science, allergies","medical science, children's health","medical science, allergies",1,0.1
+1,"medical science, children's health","civil engineering, remote sensing","medical science, children's health","civil engineering, remote sensing",1,0.1
+1,"computer science, computer graphics","computer science, image processing","computer science, computer graphics","computer science, image processing",1,0.1
+1,"computer science, computer graphics","computer science, network security","computer science, computer graphics","computer science, network security",1,0.1
+1,"computer science, computer graphics","computer science, algorithm design","computer science, computer graphics","computer science, algorithm design",1,0.1
+1,"computer science, computer programming","mechanical engineering, computer-aided design","computer science, computer programming","mechanical engineering, computer-aided design",1,0.1
+1,"computer science, computer programming","civil engineering, water pollution","computer science, computer programming","civil engineering, water pollution",1,0.1
+1,"computer science, computer vision","mechanical engineering, strength of materials","computer science, computer vision","mechanical engineering, strength of materials",1,0.1
+1,"mechanical engineering, computer-aided design","medical science, osteoarthritis","mechanical engineering, computer-aided design","medical science, osteoarthritis",1,0.1
+1,"mechanical engineering, computer-aided design","civil engineering, construction management","mechanical engineering, computer-aided design","civil engineering, construction management",1,0.1
+1,"mechanical engineering, computer-aided design","computer science, bioinformatics","mechanical engineering, computer-aided design","computer science, bioinformatics",1,0.1
+1,"civil engineering, construction management","medical science, hiv/aids","civil engineering, construction management","medical science, hiv/aids",1,0.1
+1,"electrical engineering, control engineering","electrical engineering, state space representation","electrical engineering, control engineering","electrical engineering, state space representation",1,0.1
+1,"electrical engineering, control engineering","civil engineering, geotextile","electrical engineering, control engineering","civil engineering, geotextile",1,0.1
+1,"electrical engineering, control engineering","electrical engineering, electrical network","electrical engineering, control engineering","electrical engineering, electrical network",1,0.1
+1,"medical science, crohn's disease","medical science, medicare","medical science, crohn's disease","medical science, medicare",1,0.1
+1,"medical science, crohn's disease","medical science, alzheimer's disease","medical science, crohn's disease","medical science, alzheimer's disease",1,0.1
+1,"computer science, data structures","computer science, machine learning","computer science, data structures","computer science, machine learning",1,0.1
+1,"computer science, data structures","computer science, parallel computing","computer science, data structures","computer science, parallel computing",1,0.1
+1,"computer science, data structures","computer science, cryptography","computer science, data structures","computer science, cryptography",1,0.1
+1,"computer science, data structures","computer science, symbolic computation","computer science, data structures","computer science, symbolic computation",1,0.1
+1,"computer science, data structures","computer science, software engineering","computer science, data structures","computer science, software engineering",1,0.1
+1,"medical science, dementia","medical science, heart disease","medical science, dementia","medical science, heart disease",1,0.1
+1,"medical science, dementia","medical science, migraine","medical science, dementia","medical science, migraine",1,0.1
+1,"medical science, dementia","psychology, attention","medical science, dementia","psychology, attention",1,0.1
+1,"medical science, dementia","biochemistry, genetics","medical science, dementia","biochemistry, genetics",1,0.1
+1,"medical science, diabetes","medical science, skin care","medical science, diabetes","medical science, skin care",1,0.1
+1,"medical science, digestive health","biochemistry, genetics","medical science, digestive health","biochemistry, genetics",1,0.1
+1,"electrical engineering, digital control","electrical engineering, analog signal processing","electrical engineering, digital control","electrical engineering, analog signal processing",1,0.1
+1,"electrical engineering, digital control","electrical engineering, microcontroller","electrical engineering, digital control","electrical engineering, microcontroller",1,0.1
+1,"electrical engineering, digital control","civil engineering, ambient intelligence","electrical engineering, digital control","civil engineering, ambient intelligence",1,0.1
+1,"electrical engineering, digital control","electrical engineering, electric motor","electrical engineering, digital control","electrical engineering, electric motor",1,0.1
+1,"computer science, distributed computing","computer science, parallel computing","computer science, distributed computing","computer science, parallel computing",1,0.1
+1,"computer science, distributed computing","computer science, algorithm design","computer science, distributed computing","computer science, algorithm design",1,0.1
+1,"psychology, eating disorders","medical science, mental health","psychology, eating disorders","medical science, mental health",1,0.1
+1,"psychology, eating disorders","biochemistry, genetics","psychology, eating disorders","biochemistry, genetics",1,0.1
+1,"psychology, eating disorders","psychology, prenatal development","psychology, eating disorders","psychology, prenatal development",1,0.1
+1,"psychology, eating disorders","psychology, prejudice","psychology, eating disorders","psychology, prejudice",1,0.1
+1,"psychology, eating disorders","medical science, bipolar disorder","psychology, eating disorders","medical science, bipolar disorder",1,0.1
+1,"psychology, eating disorders","medical science, children's health","psychology, eating disorders","medical science, children's health",1,0.1
+1,"electrical engineering, electric motor","medical science, heart disease","electrical engineering, electric motor","medical science, heart disease",1,0.1
+1,"electrical engineering, electric motor","electrical engineering, control engineering","electrical engineering, electric motor","electrical engineering, control engineering",1,0.1
+1,"electrical engineering, electric motor","computer science, algorithm design","electrical engineering, electric motor","computer science, algorithm design",1,0.1
+1,"electrical engineering, electrical circuits","computer science, computer programming","electrical engineering, electrical circuits","computer science, computer programming",1,0.1
+1,"electrical engineering, electrical circuits","mechanical engineering, materials engineering","electrical engineering, electrical circuits","mechanical engineering, materials engineering",1,0.1
+1,"electrical engineering, electrical circuits","electrical engineering, digital control","electrical engineering, electrical circuits","electrical engineering, digital control",1,0.1
+1,"electrical engineering, electrical generator","electrical engineering, control engineering","electrical engineering, electrical generator","electrical engineering, control engineering",1,0.1
+1,"electrical engineering, electrical network","mechanical engineering, materials engineering","electrical engineering, electrical network","mechanical engineering, materials engineering",1,0.1
+1,"electrical engineering, electricity","mechanical engineering, machine design","electrical engineering, electricity","mechanical engineering, machine design",1,0.1
+1,"electrical engineering, electricity","civil engineering, green building","electrical engineering, electricity","civil engineering, green building",1,0.1
+1,"medical science, emergency contraception","psychology, leadership","medical science, emergency contraception","psychology, leadership",1,0.1
+1,"medical science, emergency contraception","psychology, child abuse","medical science, emergency contraception","psychology, child abuse",1,0.1
+1,"medical science, emergency contraception","medical science, rheumatoid arthritis","medical science, emergency contraception","medical science, rheumatoid arthritis",1,0.1
+1,"biochemistry, enzymology","biochemistry, genetics","biochemistry, enzymology","biochemistry, genetics",1,0.1
+1,"biochemistry, enzymology","medical science, heart disease","biochemistry, enzymology","medical science, heart disease",1,0.1
+1,"mechanical engineering, fluid mechanics","medical science, heart disease","mechanical engineering, fluid mechanics","medical science, heart disease",1,0.1
+1,"medical science, fungal infection","biochemistry, immunology","medical science, fungal infection","biochemistry, immunology",1,0.1
+1,"medical science, fungal infection","medical science, asthma","medical science, fungal infection","medical science, asthma",1,0.1
+1,"psychology, gender roles","medical science, birth control","psychology, gender roles","medical science, birth control",1,0.1
+1,"biochemistry, genetics","biochemistry, human metabolism","biochemistry, genetics","biochemistry, human metabolism",1,0.1
+1,"biochemistry, genetics","biochemistry, immunology","biochemistry, genetics","biochemistry, immunology",1,0.1
+1,"biochemistry, genetics","medical science, heart disease","biochemistry, genetics","medical science, heart disease",1,0.1
+1,"biochemistry, genetics","medical science, cancer","biochemistry, genetics","medical science, cancer",1,0.1
+1,"biochemistry, genetics","computer science, machine learning","biochemistry, genetics","computer science, machine learning",1,0.1
+1,"civil engineering, geotextile","civil engineering, water pollution","civil engineering, geotextile","civil engineering, water pollution",1,0.1
+1,"medical science, headache","psychology, leadership","medical science, headache","psychology, leadership",1,0.1
+1,"medical science, headache","medical science, cancer","medical science, headache","medical science, cancer",1,0.1
+1,"medical science, healthy sleep","medical science, mental health","medical science, healthy sleep","medical science, mental health",1,0.1
+1,"medical science, heart disease","biochemistry, genetics","medical science, heart disease","biochemistry, genetics",1,0.1
+1,"medical science, heart disease","medical science, senior health","medical science, heart disease","medical science, senior health",1,0.1
+1,"medical science, hepatitis c","medical science, cancer","medical science, hepatitis c","medical science, cancer",1,0.1
+1,"medical science, hereditary angioedema","biochemistry, cell biology","medical science, hereditary angioedema","biochemistry, cell biology",1,0.1
+1,"medical science, hereditary angioedema","biochemistry, immunology","medical science, hereditary angioedema","biochemistry, immunology",1,0.1
+1,"medical science, hereditary angioedema","medical science, allergies","medical science, hereditary angioedema","medical science, allergies",1,0.1
+1,"medical science, hiv/aids","medical science, mental health","medical science, hiv/aids","medical science, mental health",1,0.1
+1,"medical science, hiv/aids","medical science, rheumatoid arthritis","medical science, hiv/aids","medical science, rheumatoid arthritis",1,0.1
+1,"medical science, hiv/aids","biochemistry, immunology","medical science, hiv/aids","biochemistry, immunology",1,0.1
+1,"biochemistry, human metabolism","medical science, heart disease","biochemistry, human metabolism","medical science, heart disease",1,0.1
+1,"mechanical engineering, hydraulics","biochemistry, human metabolism","mechanical engineering, hydraulics","biochemistry, human metabolism",1,0.1
+1,"mechanical engineering, hydraulics","civil engineering, water pollution","mechanical engineering, hydraulics","civil engineering, water pollution",1,0.1
+1,"medical science, hypothyroidism","medical science, children's health","medical science, hypothyroidism","medical science, children's health",1,0.1
+1,"medical science, hypothyroidism","medical science, cancer","medical science, hypothyroidism","medical science, cancer",1,0.1
+1,"computer science, image processing","computer science, algorithm design","computer science, image processing","computer science, algorithm design",1,0.1
+1,"computer science, image processing","computer science, computer vision","computer science, image processing","computer science, computer vision",1,0.1
+1,"computer science, image processing","electrical engineering, electric motor","computer science, image processing","electrical engineering, electric motor",1,0.1
+1,"computer science, image processing","civil engineering, construction management","computer science, image processing","civil engineering, construction management",1,0.1
+1,"biochemistry, immunology","medical science, hiv/aids","biochemistry, immunology","medical science, hiv/aids",1,0.1
+1,"biochemistry, immunology","medical science, cancer","biochemistry, immunology","medical science, cancer",1,0.1
+1,"mechanical engineering, internal combustion engine","computer science, algorithm design","mechanical engineering, internal combustion engine","computer science, algorithm design",1,0.1
+1,"medical science, irritable bowel syndrome","medical science, mental health","medical science, irritable bowel syndrome","medical science, mental health",1,0.1
+1,"medical science, irritable bowel syndrome","biochemistry, molecular biology","medical science, irritable bowel syndrome","biochemistry, molecular biology",1,0.1
+1,"psychology, leadership","medical science, birth control","psychology, leadership","medical science, birth control",1,0.1
+1,"psychology, leadership","medical science, stress management","psychology, leadership","medical science, stress management",1,0.1
+1,"psychology, leadership","civil engineering, construction management","psychology, leadership","civil engineering, construction management",1,0.1
+1,"psychology, leadership","biochemistry, immunology","psychology, leadership","biochemistry, immunology",1,0.1
+1,"psychology, leadership","psychology, prejudice","psychology, leadership","psychology, prejudice",1,0.1
+1,"psychology, leadership","medical science, senior health","psychology, leadership","medical science, senior health",1,0.1
+1,"electrical engineering, lorentz force law","electrical engineering, electrical generator","electrical engineering, lorentz force law","electrical engineering, electrical generator",1,0.1
+1,"electrical engineering, lorentz force law","computer science, symbolic computation","electrical engineering, lorentz force law","computer science, symbolic computation",1,0.1
+1,"medical science, low testosterone","medical science, osteoporosis","medical science, low testosterone","medical science, osteoporosis",1,0.1
+1,"medical science, low testosterone","medical science, cancer","medical science, low testosterone","medical science, cancer",1,0.1
+1,"medical science, low testosterone","medical science, heart disease","medical science, low testosterone","medical science, heart disease",1,0.1
+1,"medical science, lymphoma","medical science, kidney health","medical science, lymphoma","medical science, kidney health",1,0.1
+1,"medical science, lymphoma","biochemistry, polymerase chain reaction","medical science, lymphoma","biochemistry, polymerase chain reaction",1,0.1
+1,"medical science, lymphoma","medical science, multiple sclerosis","medical science, lymphoma","medical science, multiple sclerosis",1,0.1
+1,"medical science, lymphoma","biochemistry, immunology","medical science, lymphoma","biochemistry, immunology",1,0.1
+1,"medical science, lymphoma","computer science, bioinformatics","medical science, lymphoma","computer science, bioinformatics",1,0.1
+1,"computer science, machine learning","computer science, algorithm design","computer science, machine learning","computer science, algorithm design",1,0.1
+1,"mechanical engineering, manufacturing engineering","medical science, sports injuries","mechanical engineering, manufacturing engineering","medical science, sports injuries",1,0.1
+1,"mechanical engineering, manufacturing engineering","mechanical engineering, machine design","mechanical engineering, manufacturing engineering","mechanical engineering, machine design",1,0.1
+1,"mechanical engineering, materials engineering","civil engineering, construction management","mechanical engineering, materials engineering","civil engineering, construction management",1,0.1
+1,"mechanical engineering, materials engineering","mechanical engineering, strength of materials","mechanical engineering, materials engineering","mechanical engineering, strength of materials",1,0.1
+1,"mechanical engineering, materials engineering","biochemistry, immunology","mechanical engineering, materials engineering","biochemistry, immunology",1,0.1
+1,"mechanical engineering, materials engineering","computer science, parallel computing","mechanical engineering, materials engineering","computer science, parallel computing",1,0.1
+1,"psychology, media violence","psychology, prosocial behavior","psychology, media violence","psychology, prosocial behavior",1,0.1
+1,"medical science, medicare","medical science, osteoarthritis","medical science, medicare","medical science, osteoarthritis",1,0.1
+1,"medical science, medicare","medical science, osteoporosis","medical science, medicare","medical science, osteoporosis",1,0.1
+1,"medical science, menopause","medical science, birth control","medical science, menopause","medical science, birth control",1,0.1
+1,"medical science, mental health","psychology, depression","medical science, mental health","psychology, depression",1,0.1
+1,"medical science, mental health","psychology, prejudice","medical science, mental health","psychology, prejudice",1,0.1
+1,"medical science, mental health","medical science, children's health","medical science, mental health","medical science, children's health",1,0.1
+1,"electrical engineering, microcontroller","mechanical engineering, machine design","electrical engineering, microcontroller","mechanical engineering, machine design",1,0.1
+1,"electrical engineering, microcontroller","computer science, machine learning","electrical engineering, microcontroller","computer science, machine learning",1,0.1
+1,"medical science, migraine","medical science, anxiety","medical science, migraine","medical science, anxiety",1,0.1
+1,"medical science, migraine","medical science, bipolar disorder","medical science, migraine","medical science, bipolar disorder",1,0.1
+1,"medical science, migraine","medical science, rheumatoid arthritis","medical science, migraine","medical science, rheumatoid arthritis",1,0.1
+1,"biochemistry, molecular biology","computer science, computer graphics","biochemistry, molecular biology","computer science, computer graphics",1,0.1
+1,"biochemistry, molecular biology","civil engineering, water pollution","biochemistry, molecular biology","civil engineering, water pollution",1,0.1
+1,"biochemistry, molecular biology","computer science, bioinformatics","biochemistry, molecular biology","computer science, bioinformatics",1,0.1
+1,"biochemistry, molecular biology","medical science, cancer","biochemistry, molecular biology","medical science, cancer",1,0.1
+1,"biochemistry, molecular biology","biochemistry, enzymology","biochemistry, molecular biology","biochemistry, enzymology",1,0.1
+1,"medical science, multiple sclerosis","psychology, attention","medical science, multiple sclerosis","psychology, attention",1,0.1
+1,"medical science, myelofibrosis","medical science, cancer","medical science, myelofibrosis","medical science, cancer",1,0.1
+1,"computer science, network security","computer science, cryptography","computer science, network security","computer science, cryptography",1,0.1
+1,"psychology, nonverbal communication","medical science, autism","psychology, nonverbal communication","medical science, autism",1,0.1
+1,"psychology, nonverbal communication","medical science, mental health","psychology, nonverbal communication","medical science, mental health",1,0.1
+1,"biochemistry, northern blotting","computer science, bioinformatics","biochemistry, northern blotting","computer science, bioinformatics",1,0.1
+1,"biochemistry, northern blotting","medical science, diabetes","biochemistry, northern blotting","medical science, diabetes",1,0.1
+1,"biochemistry, northern blotting","biochemistry, human metabolism","biochemistry, northern blotting","biochemistry, human metabolism",1,0.1
+1,"computer science, operating systems","computer science, software engineering","computer science, operating systems","computer science, software engineering",1,0.1
+1,"computer science, operating systems","mechanical engineering, hydraulics","computer science, operating systems","mechanical engineering, hydraulics",1,0.1
+1,"computer science, operating systems","computer science, machine learning","computer science, operating systems","computer science, machine learning",1,0.1
+1,"electrical engineering, operational amplifier","electrical engineering, digital control","electrical engineering, operational amplifier","electrical engineering, digital control",1,0.1
+1,"medical science, osteoarthritis","medical science, rheumatoid arthritis","medical science, osteoarthritis","medical science, rheumatoid arthritis",1,0.1
+1,"medical science, osteoporosis","medical science, osteoarthritis","medical science, osteoporosis","medical science, osteoarthritis",1,0.1
+1,"medical science, overactive bladder","medical science, multiple sclerosis","medical science, overactive bladder","medical science, multiple sclerosis",1,0.1
+1,"computer science, parallel computing","computer science, image processing","computer science, parallel computing","computer science, image processing",1,0.1
+1,"computer science, parallel computing","computer science, machine learning","computer science, parallel computing","computer science, machine learning",1,0.1
+1,"computer science, parallel computing","mechanical engineering, strength of materials","computer science, parallel computing","mechanical engineering, strength of materials",1,0.1
+1,"medical science, parenting","medical science, autism","medical science, parenting","medical science, autism",1,0.1
+1,"medical science, parenting","psychology, borderline personality disorder","medical science, parenting","psychology, borderline personality disorder",1,0.1
+1,"psychology, person perception","medical science, bipolar disorder","psychology, person perception","medical science, bipolar disorder",1,0.1
+1,"psychology, person perception","psychology, gender roles","psychology, person perception","psychology, gender roles",1,0.1
+1,"medical science, polycythemia vera","medical science, cancer","medical science, polycythemia vera","medical science, cancer",1,0.1
+1,"biochemistry, polymerase chain reaction","medical science, parkinson's disease","biochemistry, polymerase chain reaction","medical science, parkinson's disease",1,0.1
+1,"biochemistry, polymerase chain reaction","biochemistry, immunology","biochemistry, polymerase chain reaction","biochemistry, immunology",1,0.1
+1,"biochemistry, polymerase chain reaction","medical science, kidney health","biochemistry, polymerase chain reaction","medical science, kidney health",1,0.1
+1,"psychology, prejudice","computer science, machine learning","psychology, prejudice","computer science, machine learning",1,0.1
+1,"psychology, prejudice","medical science, cancer","psychology, prejudice","medical science, cancer",1,0.1
+1,"psychology, prejudice","psychology, gender roles","psychology, prejudice","psychology, gender roles",1,0.1
+1,"psychology, prenatal development","medical science, digestive health","psychology, prenatal development","medical science, digestive health",1,0.1
+1,"psychology, prenatal development","biochemistry, immunology","psychology, prenatal development","biochemistry, immunology",1,0.1
+1,"psychology, prenatal development","psychology, social cognition","psychology, prenatal development","psychology, social cognition",1,0.1
+1,"psychology, problem-solving","computer science, data structures","psychology, problem-solving","computer science, data structures",1,0.1
+1,"psychology, problem-solving","medical science, dementia","psychology, problem-solving","medical science, dementia",1,0.1
+1,"psychology, problem-solving","computer science, software engineering","psychology, problem-solving","computer science, software engineering",1,0.1
+1,"psychology, problem-solving","medical science, mental health","psychology, problem-solving","medical science, mental health",1,0.1
+1,"psychology, prosocial behavior","medical science, parenting","psychology, prosocial behavior","medical science, parenting",1,0.1
+1,"medical science, psoriasis","medical science, children's health","medical science, psoriasis","medical science, children's health",1,0.1
+1,"medical science, psoriasis","biochemistry, immunology","medical science, psoriasis","biochemistry, immunology",1,0.1
+1,"medical science, psoriatic arthritis","medical science, crohn's disease","medical science, psoriatic arthritis","medical science, crohn's disease",1,0.1
+1,"medical science, psoriatic arthritis","medical science, ankylosing spondylitis","medical science, psoriatic arthritis","medical science, ankylosing spondylitis",1,0.1
+1,"civil engineering, remote sensing","mechanical engineering, materials engineering","civil engineering, remote sensing","mechanical engineering, materials engineering",1,0.1
+1,"medical science, rheumatoid arthritis","medical science, osteoporosis","medical science, rheumatoid arthritis","medical science, osteoporosis",1,0.1
+1,"medical science, rheumatoid arthritis","biochemistry, immunology","medical science, rheumatoid arthritis","biochemistry, immunology",1,0.1
+1,"medical science, rheumatoid arthritis","biochemistry, cell biology","medical science, rheumatoid arthritis","biochemistry, cell biology",1,0.1
+1,"medical science, rheumatoid arthritis","psychology, depression","medical science, rheumatoid arthritis","psychology, depression",1,0.1
+1,"psychology, schizophrenia","medical science, digestive health","psychology, schizophrenia","medical science, digestive health",1,0.1
+1,"psychology, schizophrenia","medical science, autism","psychology, schizophrenia","medical science, autism",1,0.1
+1,"psychology, seasonal affective disorder","medical science, healthy sleep","psychology, seasonal affective disorder","medical science, healthy sleep",1,0.1
+1,"psychology, seasonal affective disorder","biochemistry, genetics","psychology, seasonal affective disorder","biochemistry, genetics",1,0.1
+1,"psychology, seasonal affective disorder","psychology, depression","psychology, seasonal affective disorder","psychology, depression",1,0.1
+1,"psychology, seasonal affective disorder","civil engineering, green building","psychology, seasonal affective disorder","civil engineering, green building",1,0.1
+1,"psychology, seasonal affective disorder","psychology, person perception","psychology, seasonal affective disorder","psychology, person perception",1,0.1
+1,"medical science, senior health","medical science, addiction","medical science, senior health","medical science, addiction",1,0.1
+1,"medical science, senior health","medical science, medicare","medical science, senior health","medical science, medicare",1,0.1
+1,"electrical engineering, signal-flow graph","electrical engineering, analog signal processing","electrical engineering, signal-flow graph","electrical engineering, analog signal processing",1,0.1
+1,"medical science, skin care","mechanical engineering, fluid mechanics","medical science, skin care","mechanical engineering, fluid mechanics",1,0.1
+1,"civil engineering, smart material","electrical engineering, control engineering","civil engineering, smart material","electrical engineering, control engineering",1,0.1
+1,"civil engineering, smart material","computer science, software engineering","civil engineering, smart material","computer science, software engineering",1,0.1
+1,"medical science, smoking cessation","medical science, heart disease","medical science, smoking cessation","medical science, heart disease",1,0.1
+1,"medical science, smoking cessation","medical science, cancer","medical science, smoking cessation","medical science, cancer",1,0.1
+1,"medical science, smoking cessation","medical science, addiction","medical science, smoking cessation","medical science, addiction",1,0.1
+1,"psychology, social cognition","psychology, problem-solving","psychology, social cognition","psychology, problem-solving",1,0.1
+1,"psychology, social cognition","psychology, prosocial behavior","psychology, social cognition","psychology, prosocial behavior",1,0.1
+1,"civil engineering, solar energy","electrical engineering, digital control","civil engineering, solar energy","electrical engineering, digital control",1,0.1
+1,"biochemistry, southern blotting","medical science, cancer","biochemistry, southern blotting","medical science, cancer",1,0.1
+1,"biochemistry, southern blotting","computer science, bioinformatics","biochemistry, southern blotting","computer science, bioinformatics",1,0.1
+1,"medical science, sports injuries","medical science, sprains and strains","medical science, sports injuries","medical science, sprains and strains",1,0.1
+1,"medical science, sports injuries","medical science, senior health","medical science, sports injuries","medical science, senior health",1,0.1
+1,"medical science, sprains and strains","medical science, addiction","medical science, sprains and strains","medical science, addiction",1,0.1
+1,"medical science, sprains and strains","civil engineering, construction management","medical science, sprains and strains","civil engineering, construction management",1,0.1
+1,"medical science, sprains and strains","medical science, sports injuries","medical science, sprains and strains","medical science, sports injuries",1,0.1
+1,"electrical engineering, state space representation","computer science, algorithm design","electrical engineering, state space representation","computer science, algorithm design",1,0.1
+1,"civil engineering, stealth technology","biochemistry, human metabolism","civil engineering, stealth technology","biochemistry, human metabolism",1,0.1
+1,"civil engineering, stealth technology","electrical engineering, control engineering","civil engineering, stealth technology","electrical engineering, control engineering",1,0.1
+1,"mechanical engineering, strength of materials","computer science, algorithm design","mechanical engineering, strength of materials","computer science, algorithm design",1,0.1
+1,"medical science, stress management","psychology, social cognition","medical science, stress management","psychology, social cognition",1,0.1
+1,"medical science, stress management","psychology, child abuse","medical science, stress management","psychology, child abuse",1,0.1
+1,"medical science, stress management","biochemistry, polymerase chain reaction","medical science, stress management","biochemistry, polymerase chain reaction",1,0.1
+1,"civil engineering, suspension bridge","mechanical engineering, strength of materials","civil engineering, suspension bridge","mechanical engineering, strength of materials",1,0.1
+1,"electrical engineering, system identification","computer science, machine learning","electrical engineering, system identification","computer science, machine learning",1,0.1
+1,"electrical engineering, system identification","electrical engineering, control engineering","electrical engineering, system identification","electrical engineering, control engineering",1,0.1
+1,"electrical engineering, voltage law","civil engineering, smart material","electrical engineering, voltage law","civil engineering, smart material",1,0.1
+1,"electrical engineering, voltage law","mechanical engineering, strength of materials","electrical engineering, voltage law","mechanical engineering, strength of materials",1,0.1
+1,"electrical engineering, voltage law","electrical engineering, control engineering","electrical engineering, voltage law","electrical engineering, control engineering",1,0.1
+1,"civil engineering, water pollution","civil engineering, solar energy","civil engineering, water pollution","civil engineering, solar energy",1,0.1
+1,"civil engineering, water pollution","mechanical engineering, hydraulics","civil engineering, water pollution","mechanical engineering, hydraulics",1,0.1
+1,"civil engineering, water pollution","civil engineering, green building","civil engineering, water pollution","civil engineering, green building",1,0.1
+1,"medical science, weight loss","civil engineering, smart material","medical science, weight loss","civil engineering, smart material",1,0.1
+1,"medical science, weight loss","mechanical engineering, hydraulics","medical science, weight loss","mechanical engineering, hydraulics",1,0.1
+1,"medical science, weight loss","mechanical engineering, thermodynamics","medical science, weight loss","mechanical engineering, thermodynamics",1,0.1
+1,"medical science, weight loss","biochemistry, human metabolism","medical science, weight loss","biochemistry, human metabolism",1,0.1
+1,"medical science, weight loss","medical science, children's health","medical science, weight loss","medical science, children's health",1,0.1
